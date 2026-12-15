@@ -30,3 +30,7 @@ Windows Python 3.9.0: both runners exited successfully; 24 PASS and 40 EXPECTED_
 ## Static attribution review (2026-12-15)
 
 OLLM and EDC supplied ZIP hashes and embedded commit identifiers match the manifest. The AutoSchemaKG review ZIP has SHA-256 `59d8a11f09c1f26dc77521f7c019786e42e45a7833ac809ddc6b0ba1901cdc4a` and no ZIP commit comment; its identity with the original snapshot is unverified. All three bundled license texts match the supplied review sources byte-for-byte. Four reference-derived modules were compared with relevant upstream functions and annotated. Upstream repository commit verification, exhaustive source/fixture provenance and original AutoSchemaKG archive verification remain open. No upstream runtime reproduction is claimed.
+
+## Release archive verification (2026-12-15)
+
+All three original supplied ZIP SHA-256 hashes and embedded commit identifiers match the recorded manifests. Bundled license text matches the original archives after newline normalization. The earlier byte-for-byte license claim applies only to the previously reviewed local copies, not the Git archive. Five EXP002 fixtures were restored to their original CRLF bytes after Git normalization caused a manifest mismatch; fixture paths are now exempt from text normalization. Original manifest hashes are unchanged. Remote commit verification and exhaustive provenance review remain open.

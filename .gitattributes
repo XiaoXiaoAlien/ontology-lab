@@ -7,3 +7,6 @@
 *.jsonl text eol=lf
 *.csv text eol=lf
 *.md text eol=lf
+
+# Frozen fixture bytes must match the original manifests.
+experiments/phase1/*/fixtures/** -text
