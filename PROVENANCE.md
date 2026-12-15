@@ -22,3 +22,7 @@ Confirm ownership and employment-related rights, compare reference-derived imple
 
 ## Candidate review
 The owner confirmed personal research ownership and permission to publish; employment agreements were not independently reviewed. The owner selected MIT for original contributions. Upstream license texts are included; full source-level attribution and upstream commit verification remain pending.
+
+## Local verification
+
+Windows Python 3.9.0: both runners exited successfully; 24 PASS and 40 EXPECTED_LIMITATION across 64 arms. The owner confirmed publication rights. Development was AI-assisted, including Codex and ChatGPT. Full source-level attribution and upstream commit verification remain open.

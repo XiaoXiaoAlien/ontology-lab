@@ -17,9 +17,9 @@ How can we construct knowledge automatically without losing, distorting, or inve
 
 | Experiment | Scope | Status |
 |---|---|---|
-| EXP001 | Evaluator calibration: graph metrics, relations and evidence validation | 21 synthetic test arms implemented in local research workspace |
-| EXP002 | Aggregation, normalization, lifecycle, export and representation | 43 synthetic test arms implemented in local research workspace |
-| EXP003 | Natural-language versus structured local LLM extraction | Protocol and provisional reference data; inference pending |
+| EXP001 | Evaluator calibration: graph metrics, relations and evidence validation | 21 synthetic test arms included in this repository |
+| EXP002 | Aggregation, normalization, lifecycle, export and representation | 43 synthetic test arms included in this repository |
+| EXP003 | Natural-language versus structured local LLM extraction | Protocol included; reference data excluded; inference pending |
 
 These experiments are targeted controls, not proof of general ontology construction performance. The complete builder is not yet implemented. This release candidate includes EXP001 and EXP002 synthetic fixtures and code, and EXP003 protocols only.
 
@@ -41,3 +41,9 @@ python -B experiments/phase1/exp002_information_preservation/tests/run.py --unit
 ```
 
 Expected limitations are intentional controls, not evidence of general model performance.
+
+## Reproducibility
+
+Local Windows (Python 3.9.0) execution returned exit code 0 for both runners. EXP001: 3 PASS, 18 EXPECTED_LIMITATION; EXP002: 21 PASS, 22 EXPECTED_LIMITATION, 0 FAIL and 0 BLOCKED. All 64 arms matched the expected outcomes reported by the runners. This is not an end-to-end ontology builder benchmark.
+
+See [CITATION.cff](CITATION.cff) for citation metadata.
