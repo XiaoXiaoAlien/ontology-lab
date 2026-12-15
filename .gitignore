@@ -208,3 +208,6 @@ cython_debug/
 
 # Temporary research artifacts
 /tmp/
+
+# Generated experiment outputs
+**/results/
