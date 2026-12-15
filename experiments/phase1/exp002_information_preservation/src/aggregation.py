@@ -1,3 +1,7 @@
+# Reference-derived portions: OLLM, Apache-2.0 (LICENSES/OLLM-Apache-2.0.txt).
+# Sources: ollm/experiments/ollm/export_graph.py (path regex and votes),
+# ollm/experiments/post_processing.py (pruning). Modified for configurable root,
+# exact rational arithmetic, provenance and protected-edge contrasts.
 import re
 from collections import Counter, defaultdict
 from fractions import Fraction

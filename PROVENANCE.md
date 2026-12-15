@@ -26,3 +26,7 @@ The owner confirmed personal research ownership and permission to publish; emplo
 ## Local verification
 
 Windows Python 3.9.0: both runners exited successfully; 24 PASS and 40 EXPECTED_LIMITATION across 64 arms. The owner confirmed publication rights. Development was AI-assisted, including Codex and ChatGPT. Full source-level attribution and upstream commit verification remain open.
+
+## Static attribution review (2026-12-15)
+
+OLLM and EDC supplied ZIP hashes and embedded commit identifiers match the manifest. The AutoSchemaKG review ZIP has SHA-256 `59d8a11f09c1f26dc77521f7c019786e42e45a7833ac809ddc6b0ba1901cdc4a` and no ZIP commit comment; its identity with the original snapshot is unverified. All three bundled license texts match the supplied review sources byte-for-byte. Four reference-derived modules were compared with relevant upstream functions and annotated. Upstream repository commit verification, exhaustive source/fixture provenance and original AutoSchemaKG archive verification remain open. No upstream runtime reproduction is claimed.

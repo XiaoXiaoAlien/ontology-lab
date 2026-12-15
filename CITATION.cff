@@ -3,5 +3,5 @@ message: "If you use this research software, please cite it using this metadata.
 title: ontology-lab
 type: software
 authors:
-  - name: XiaoXiaoAlien
+  - family-names: XiaoXiaoAlien
 license: MIT

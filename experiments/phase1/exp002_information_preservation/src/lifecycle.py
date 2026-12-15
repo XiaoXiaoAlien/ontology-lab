@@ -1,3 +1,7 @@
+# Reference-derived canonicalization control: EDC, MIT.
+# Copyright (c) 2024 CLeAR; see LICENSES/EDC-MIT.txt.
+# Source: edc/schema_canonicalization.py, canonicalize and llm_verify.
+# Modified to use frozen responses; lifecycle and revalidation are project controls.
 import json
 
 

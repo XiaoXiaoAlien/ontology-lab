@@ -17,3 +17,7 @@ These are targeted behavior reproductions and project variants, not full upstrea
 - AutoSchemaKG: EXP002 `src/export.py`.
 
 These paths identify reference-derived behavior for further review, not a determination of copied expression. Preserve applicable upstream notices and identify modifications before public distribution.
+
+## Static review findings (2026-12-15)
+
+OLLM `graph.py`: fixed-vector reproduction of literal, fuzzy and continuous metrics from `ollm/eval/graph_metrics.py`. `aggregation.py`: adapted path regex and per-record voting from `ollm/experiments/ollm/export_graph.py`, plus pruning from `ollm/experiments/post_processing.py`. EDC `lifecycle.py`: fixed-response canonicalization control from `edc/schema_canonicalization.py`. AutoSchemaKG `export.py`: adapted export conventions from `atlas_rag/kg_construction/utils/json_processing/json_to_csv.py`, `json_processing/json_to_graphml.py` and `csv_processing/csv_to_graphml.py` under that utils directory. File headers identify modifications and applicable upstream licenses. The original AutoSchemaKG archive and remote commit identities remain unverified; this is a targeted review, not an exhaustive originality determination.

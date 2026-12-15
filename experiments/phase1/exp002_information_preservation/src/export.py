@@ -1,3 +1,8 @@
+# Reference-derived export controls: AutoSchemaKG, MIT.
+# Copyright (c) 2025 HKUST-KnowComp; see LICENSES/AutoSchemaKG-MIT.txt.
+# Sources: atlas_rag/kg_construction/utils/{json_processing/json_to_csv.py,
+# json_processing/json_to_graphml.py,csv_processing/csv_to_graphml.py}.
+# Modified for in-memory fixtures, explicit event identity and evidence diagnostics.
 import csv
 import hashlib
 import io

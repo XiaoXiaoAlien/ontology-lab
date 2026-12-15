@@ -1,3 +1,6 @@
+# Reference-derived portions: OLLM, Apache-2.0 (LICENSES/OLLM-Apache-2.0.txt).
+# Source: ollm/eval/graph_metrics.py, safe_f1 and literal/fuzzy/continuous metrics.
+# Modified for fixed vectors, standard-library assignment and diagnostic zero guards.
 """EXP001's independent, fixed-vector OLLM matching reproduction."""
 
 import math
