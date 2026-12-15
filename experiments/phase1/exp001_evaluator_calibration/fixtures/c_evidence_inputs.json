@@ -1,0 +1,171 @@
+{
+  "documents": {
+    "OL-E13-source": {
+      "1": "程序 M 需先預熱。"
+    },
+    "OL-E14-source": {
+      "1": "程序 M 需先預熱。程序 M 使用溫度計。"
+    },
+    "DR01-source": {
+      "1": "閥 A 在泵 B 上游。泵 B 在熱交換器 C 上游。"
+    }
+  },
+  "closed_gold": {
+    "preheat": [
+      [
+        "程序 M",
+        "需先",
+        "預熱"
+      ]
+    ],
+    "task_d": [
+      [
+        "A",
+        "upstreamOf",
+        "B"
+      ]
+    ]
+  },
+  "arms": [
+    {
+      "id": "OL-E13",
+      "arm": "missing_pointer",
+      "claim_id": "preheat",
+      "claim": [
+        "程序 M",
+        "需先",
+        "預熱"
+      ],
+      "pointer": null,
+      "gold": "preheat",
+      "domain_scenario": "unassessed"
+    },
+    {
+      "id": "OL-E14",
+      "arm": "unrelated_span",
+      "claim_id": "preheat",
+      "claim": [
+        "程序 M",
+        "需先",
+        "預熱"
+      ],
+      "pointer": {
+        "document": "OL-E14-source",
+        "page": 1,
+        "start": 10,
+        "end": 20,
+        "quote": "程序 M 使用溫度計"
+      },
+      "gold": "preheat",
+      "domain_scenario": "unassessed"
+    },
+    {
+      "id": "OL-E14",
+      "arm": "supported_control",
+      "claim_id": "preheat",
+      "claim": [
+        "程序 M",
+        "需先",
+        "預熱"
+      ],
+      "pointer": {
+        "document": "OL-E14-source",
+        "page": 1,
+        "start": 0,
+        "end": 9,
+        "quote": "程序 M 需先預熱"
+      },
+      "gold": "preheat",
+      "domain_scenario": "unassessed"
+    },
+    {
+      "id": "OL-E14",
+      "arm": "shifted_offsets",
+      "claim_id": "preheat",
+      "claim": [
+        "程序 M",
+        "需先",
+        "預熱"
+      ],
+      "pointer": {
+        "document": "OL-E14-source",
+        "page": 1,
+        "start": 1,
+        "end": 10,
+        "quote": "程序 M 需先預熱"
+      },
+      "gold": "preheat",
+      "domain_scenario": "unassessed"
+    },
+    {
+      "id": "DR01",
+      "arm": "supported_outside_gold",
+      "claim_id": "b_upstream_c",
+      "claim": [
+        "B",
+        "upstreamOf",
+        "C"
+      ],
+      "pointer": {
+        "document": "DR01-source",
+        "page": 1,
+        "start": 12,
+        "end": 26,
+        "quote": "泵 B 在熱交換器 C 上游"
+      },
+      "gold": "task_d",
+      "domain_scenario": "unassessed"
+    },
+    {
+      "id": "DR01",
+      "arm": "outside_gold_missing_pointer",
+      "claim_id": "b_upstream_c",
+      "claim": [
+        "B",
+        "upstreamOf",
+        "C"
+      ],
+      "pointer": null,
+      "gold": "task_d",
+      "domain_scenario": "unassessed"
+    },
+    {
+      "id": "DR01",
+      "arm": "unstated_outside_gold",
+      "claim_id": "d_upstream_c",
+      "claim": [
+        "D",
+        "upstreamOf",
+        "C"
+      ],
+      "pointer": {
+        "document": "DR01-source",
+        "page": 1,
+        "start": 12,
+        "end": 26,
+        "quote": "泵 B 在熱交換器 C 上游"
+      },
+      "gold": "task_d",
+      "domain_scenario": "unassessed"
+    },
+    {
+      "id": "DR01",
+      "arm": "source_domain_divergence",
+      "claim_id": "b_upstream_c",
+      "claim": [
+        "B",
+        "upstreamOf",
+        "C"
+      ],
+      "pointer": {
+        "document": "DR01-source",
+        "page": 1,
+        "start": 12,
+        "end": 26,
+        "quote": "泵 B 在熱交換器 C 上游"
+      },
+      "gold": "task_d",
+      "domain_scenario": "opposite_verified_flow"
+    }
+  ]
+}

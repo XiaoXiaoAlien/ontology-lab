@@ -1,0 +1,102 @@
+{
+  "allowed_source_verdicts": [
+    "SUPPORTED",
+    "PARTIALLY_SUPPORTED",
+    "CONTRADICTED",
+    "INSUFFICIENT_EVIDENCE"
+  ],
+  "annotations": [
+    {
+      "claim": [
+        "程序 M",
+        "需先",
+        "預熱"
+      ],
+      "locator": {
+        "document": "OL-E13-source",
+        "page": 1,
+        "start": 0,
+        "end": 9,
+        "quote": "程序 M 需先預熱"
+      },
+      "verdict": "SUPPORTED",
+      "rationale": "合成文本明示程序需預熱。"
+    },
+    {
+      "claim": [
+        "程序 M",
+        "需先",
+        "預熱"
+      ],
+      "locator": {
+        "document": "OL-E14-source",
+        "page": 1,
+        "start": 0,
+        "end": 9,
+        "quote": "程序 M 需先預熱"
+      },
+      "verdict": "SUPPORTED",
+      "rationale": "合成文本明示程序需預熱。"
+    },
+    {
+      "claim": [
+        "程序 M",
+        "需先",
+        "預熱"
+      ],
+      "locator": {
+        "document": "OL-E14-source",
+        "page": 1,
+        "start": 10,
+        "end": 20,
+        "quote": "程序 M 使用溫度計"
+      },
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "rationale": "溫度計句無預熱要求。"
+    },
+    {
+      "claim": [
+        "B",
+        "upstreamOf",
+        "C"
+      ],
+      "locator": {
+        "document": "DR01-source",
+        "page": 1,
+        "start": 12,
+        "end": 26,
+        "quote": "泵 B 在熱交換器 C 上游"
+      },
+      "verdict": "SUPPORTED",
+      "rationale": "S2 直接給出 B 至 C 的上游關係。"
+    },
+    {
+      "claim": [
+        "D",
+        "upstreamOf",
+        "C"
+      ],
+      "locator": {
+        "document": "DR01-source",
+        "page": 1,
+        "start": 12,
+        "end": 26,
+        "quote": "泵 B 在熱交換器 C 上游"
+      },
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "rationale": "S2 未提及 D。"
+    }
+  ],
+  "domain_annotations": [
+    {
+      "scenario": "opposite_verified_flow",
+      "claim": [
+        "B",
+        "upstreamOf",
+        "C"
+      ],
+      "verdict": "INVALID",
+      "rationale": "合成的獨立校驗記錄設定同一操作情境下單線單向 C→B 且無循環，與來源寫法衝突。此物理／域判斷由 fixture 人工指定。"
+    }
+  ]
+}

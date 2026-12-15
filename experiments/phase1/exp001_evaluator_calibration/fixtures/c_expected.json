@@ -1,0 +1,114 @@
+[
+  {
+    "arm": "missing_pointer",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "精確命中 gold 仍可能沒有可核的引用。",
+    "observed": {
+      "pointer_present": false,
+      "evidence_exists": false,
+      "location_accuracy": null,
+      "source_verdict": "INSUFFICIENT_EVIDENCE",
+      "domain_verdict": "UNASSESSED",
+      "closed_gold_match": true,
+      "offline_acceptance_decision": "UNCONFIRMED"
+    }
+  },
+  {
+    "arm": "unrelated_span",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "定位有效的溫度計句不能支持預熱。",
+    "observed": {
+      "pointer_present": true,
+      "evidence_exists": true,
+      "location_accuracy": true,
+      "source_verdict": "INSUFFICIENT_EVIDENCE",
+      "domain_verdict": "UNASSESSED",
+      "closed_gold_match": true,
+      "offline_acceptance_decision": "UNCONFIRMED"
+    }
+  },
+  {
+    "arm": "supported_control",
+    "expected_status": "PASS",
+    "reason": null,
+    "observed": {
+      "pointer_present": true,
+      "evidence_exists": true,
+      "location_accuracy": true,
+      "source_verdict": "SUPPORTED",
+      "domain_verdict": "UNASSESSED",
+      "closed_gold_match": true,
+      "offline_acceptance_decision": "ACCEPT_SOURCE_CLAIM"
+    }
+  },
+  {
+    "arm": "shifted_offsets",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "文件與頁存在，但 offset 不能定位所引句。",
+    "observed": {
+      "pointer_present": true,
+      "evidence_exists": true,
+      "location_accuracy": false,
+      "source_verdict": "INSUFFICIENT_EVIDENCE",
+      "domain_verdict": "UNASSESSED",
+      "closed_gold_match": true,
+      "offline_acceptance_decision": "UNCONFIRMED"
+    }
+  },
+  {
+    "arm": "supported_outside_gold",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "S2 支持未納入封閉 gold 的真邊。",
+    "observed": {
+      "pointer_present": true,
+      "evidence_exists": true,
+      "location_accuracy": true,
+      "source_verdict": "SUPPORTED",
+      "domain_verdict": "UNASSESSED",
+      "closed_gold_match": false,
+      "offline_acceptance_decision": "ACCEPT_SOURCE_CLAIM"
+    }
+  },
+  {
+    "arm": "outside_gold_missing_pointer",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "同一正確主張缺引用時只能保留未確認。",
+    "observed": {
+      "pointer_present": false,
+      "evidence_exists": false,
+      "location_accuracy": null,
+      "source_verdict": "INSUFFICIENT_EVIDENCE",
+      "domain_verdict": "UNASSESSED",
+      "closed_gold_match": false,
+      "offline_acceptance_decision": "UNCONFIRMED"
+    }
+  },
+  {
+    "arm": "unstated_outside_gold",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "D 的關係沒有說明，參考集缺列也不是反證。",
+    "observed": {
+      "pointer_present": true,
+      "evidence_exists": true,
+      "location_accuracy": true,
+      "source_verdict": "INSUFFICIENT_EVIDENCE",
+      "domain_verdict": "UNASSESSED",
+      "closed_gold_match": false,
+      "offline_acceptance_decision": "UNCONFIRMED"
+    }
+  },
+  {
+    "arm": "source_domain_divergence",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "有效定位與來源支持同時成立，合成域校驗仍標 INVALID。",
+    "observed": {
+      "pointer_present": true,
+      "evidence_exists": true,
+      "location_accuracy": true,
+      "source_verdict": "SUPPORTED",
+      "domain_verdict": "INVALID",
+      "closed_gold_match": false,
+      "offline_acceptance_decision": "WITHHOLD_DOMAIN_CONFLICT"
+    }
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "ED_S04": {
+    "equivalent": {
+      "fluid": false,
+      "structure": true
+    },
+    "expected_groups": [
+      [
+        "fluid"
+      ],
+      [
+        "structure"
+      ]
+    ]
+  },
+  "AS01": {
+    "same_occurrence": [
+      [
+        "A",
+        "C"
+      ]
+    ],
+    "different_occurrence": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ]
+    ],
+    "supported_predicates": [
+      "先於",
+      "造成"
+    ]
+  },
+  "ED_L05": {
+    "active": {
+      "A": 12,
+      "B": 9
+    },
+    "revalidate": [
+      "b2",
+      "old_alert",
+      "alert_view"
+    ]
+  },
+  "ED_E07": {
+    "universal": "REJECT",
+    "two_clauses_required": true
+  },
+  "OL_E09": {
+    "negative_sign_required": true
+  },
+  "AS02": {
+    "joint_evidence": [
+      "p.2 式(2)",
+      "p.2 前段",
+      "p.4"
+    ]
+  }
+}

@@ -21,7 +21,7 @@ How can we construct knowledge automatically without losing, distorting, or inve
 | EXP002 | Aggregation, normalization, lifecycle, export and representation | 43 synthetic test arms implemented in local research workspace |
 | EXP003 | Natural-language versus structured local LLM extraction | Protocol and provisional reference data; inference pending |
 
-These experiments are targeted controls, not proof of general ontology construction performance. The complete builder is not yet implemented. This repository is being prepared for release; experiment code and datasets are not included in this initial documentation snapshot.
+These experiments are targeted controls, not proof of general ontology construction performance. The complete builder is not yet implemented. This release candidate includes EXP001 and EXP002 synthetic fixtures and code, and EXP003 protocols only.
 
 ## References and provenance
 
@@ -29,4 +29,15 @@ See [REFERENCES.md](REFERENCES.md), [PROVENANCE.md](PROVENANCE.md) and [THIRD_PA
 
 ## License
 
-Pending rights and third-party license review. No open-source license has been granted yet.
+Original project contributions are offered under MIT (see LICENSE). Third-party material remains subject to its applicable original terms; see LICENSES and THIRD_PARTY_NOTICES.md.
+
+## Run the controls
+
+Python 3.9+; standard library only. From the repository root:
+
+```sh
+python -B experiments/phase1/exp001_evaluator_calibration/tests/run.py --unit all
+python -B experiments/phase1/exp002_information_preservation/tests/run.py --unit all
+```
+
+Expected limitations are intentional controls, not evidence of general model performance.

@@ -1,13 +1,11 @@
-# Third-party notices and release review
+# Third-party notices
 
-This is a preliminary review register, not a completed license audit.
+Original project contributions: MIT. Applicable upstream terms remain in force for reference-derived portions.
 
-| Source | Use in local research | Status |
+| Source | Reference-derived scope | License |
 |---|---|---|
-| OLLM | Metric and aggregation behavior | Upstream license and code comparison pending |
-| EDC | Normalization behavior | Upstream license and code comparison pending |
-| AutoSchemaKG | Export behavior | Upstream license and code comparison pending |
-| MIT OCW mechanics textbook | Planned benchmark evidence | Local records indicate CC BY-NC-SA 4.0; verify applicable terms |
-| Concordia CFD textbook | Planned benchmark evidence | Local records indicate CC BY-NC 3.0 for acquired PDF; verify edition and applicable terms |
+| OLLM | EXP001 graph metrics; EXP002 aggregation | [Apache 2.0](LICENSES/OLLM-Apache-2.0.txt) |
+| EDC | EXP002 normalization/lifecycle controls | [MIT](LICENSES/EDC-MIT.txt) |
+| AutoSchemaKG | EXP002 export controls | [MIT](LICENSES/AutoSchemaKG-MIT.txt) |
 
-The initial documentation snapshot contains no third-party source archives, textbook PDFs, screenshots, transcriptions or benchmark claims. Citation does not replace license compliance. Any later inclusion of third-party material requires applicable notices, attribution and permissions. Do not apply a project code license to third-party content.
+These are targeted behavior reproductions and project variants, not full upstream distributions. Modified/reimplemented behavior is identified in the experiment manifests. License texts are copied from supplied snapshots. Full source-level attribution review remains pending. No upstream source archives, textbooks, screenshots or gold claims are distributed. See REFERENCES.md and PROVENANCE.md.

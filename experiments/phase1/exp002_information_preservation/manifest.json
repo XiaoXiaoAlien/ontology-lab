@@ -1,0 +1,66 @@
+{
+  "experiment": "EXP002 Information Preservation",
+  "version": "1.0.0",
+  "frozen_date_asia_taipei": "2026-12-12",
+  "environment": {
+    "python": "3.9.0",
+    "implementation": "CPython",
+    "architecture": "AMD64",
+    "os": "Windows",
+    "compute": "CPU",
+    "dependencies": "standard library only; installed NumPy/pandas unused, NetworkX absent"
+  },
+  "numeric_tolerance": null,
+  "numeric_policy": "Integer counts, exact JSON/field identity and rational threshold arithmetic in these fixtures. Null tolerance means exact equality. Code port does not reproduce NumPy floating-point/tie behavior outside these arms.",
+  "methods": {
+    "PAPER_SPEC": "OLLM paper equations under documented quantile convention",
+    "SNAPSHOT_BEHAVIOR": "targeted independent port based on static code; no author runtime verification",
+    "PROJECT_VARIANT": "isolated contrast or metric control; no automatic extraction or semantic decision"
+  },
+  "fixture_ids": [
+    "AS01",
+    "AS02",
+    "ED-E07",
+    "ED-L02",
+    "ED-L05",
+    "ED-S04",
+    "OL-E09",
+    "OL-T03",
+    "OL-T04"
+  ],
+  "metrics": {
+    "counts": "Path occurrences count every valid line-edge, per-record votes count one per ordered edge per record; project aggregation counts distinct document IDs. Evidence key is document/version/span; independent source count is distinct explicit families.",
+    "pruning": "before/after preserve directed input edge identities and weights; protected edge recall is retained rare edge / rare edge in frozen fixture; root-added edges separate. Unsupported retained is a view diagnostic only.",
+    "false_missed_merge": "false merges / oracle non-equivalent pairs or mappings; missed merges / equivalent pairs or mappings",
+    "roundtrip": "exact fields or text clauses retained / gold fields; exclude encoding kind; pointer recall is matching original versioned source pointers / original pointers; no parsing native language from description. Field arrays count as one exact field in the macro table; list items also reported where relevant.",
+    "graph": "one-to-one exact directed typed tuple counts via multiset intersection, no closure; event identity from frozen same/different pairs. Role denominator is all five roles for each of two occurrences. Evidence denominator is all required pointer identities including dates.",
+    "lifecycle": "explicit retention and retraction of two inputs; stale active derived / impacted derived; unaffected intact / unaffected controls; active view equality vs independent clean rebuild",
+    "abstract_semantics": "Scope/negation/evidence and sign controls from frozen offline reference and explicit mutations. No runtime semantic inference."
+  },
+  "stopping": "A-D once each for the nine frozen IDs; bounded fixes of harness defects only, preserve failed logs, stop after report",
+  "architectures": "These are isolated encodings and operations, with no architecture selection.",
+  "static_archives": {
+    "references/ollm-master.zip": {
+      "sha256": "275d5a766a50f6c510a98443205c47d8958b91b261d61bd5b7dc94fe390f0160",
+      "zip_comment": "3904977dda7cbab894b090d6f8f54d1afdf972e9"
+    },
+    "references/edc-main.zip": {
+      "sha256": "0f2a99f151b2579f5f1b08e93c4385e27a54ec3fe3060fb87f206bc3888d1339",
+      "zip_comment": "02aad17e2fc1e9845c84746b384e7fd3160edc1a"
+    },
+    "references/AutoSchemaKG-main.zip": {
+      "sha256": "0edf59467c41f66c144a6ce2cc979d06fd46a2217b6e8982d31382cfd30a4917",
+      "zip_comment": "d0a1666ae6621806faf814504c73678de4e809f2"
+    }
+  },
+  "hashes": {
+    "fixtures/a_inputs.json": "c63b3dfc544366344ba62bfcceeaf5d11a80317323b2273d55071792ac8ac756",
+    "fixtures/as01.jsonl": "a406c99cb2d281dbd98ee6aecedc42ec46a3b5245300f1315f94f8895a35f517",
+    "fixtures/as01_concepts.csv": "49f9c577752f9c12b962dc621ac3e8bd2b556edeea1077d63b2656ed79796d04",
+    "fixtures/b_inputs.json": "b7dad80a45e10c0a8a71796aca9a057131b79c0a3f074128be092f1d1d15141c",
+    "fixtures/c_variants.json": "a165c0f5c62b2128e96b09482f80675e673db1eac85048d59d451624027e83e5",
+    "fixtures/d_inputs.json": "04502be356dfb443edb62685af5bcf62d2553ca8919087bc3abc5b4ec30ffda3",
+    "fixtures/expected.json": "8c46b0f1dde5db09305d4fd57c076f106030283d4c08ac576ebf5199557a59d7",
+    "fixtures/oracle.json": "d32d57de4bebe439c680a5694a71a359d1767f9e646613c333973c5cb54305b6"
+  }
+}

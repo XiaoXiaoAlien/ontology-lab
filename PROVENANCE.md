@@ -19,3 +19,6 @@ Identifiers are transcribed from experiment manifests, not independently verifie
 ## Release gates
 
 Confirm ownership and employment-related rights, compare reference-derived implementations with upstream code, verify licenses, review fixtures and documentation for sensitive or third-party content, and rerun the release candidate. Record AI-assisted development provenance where known. Do not publish company material or credentials.
+
+## Candidate review
+The owner confirmed personal research ownership and permission to publish; employment agreements were not independently reviewed. The owner selected MIT for original contributions. Upstream license texts are included; full source-level attribution and upstream commit verification remain pending.

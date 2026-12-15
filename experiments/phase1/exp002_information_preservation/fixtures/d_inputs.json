@@ -1,0 +1,388 @@
+{
+  "facts": {
+    "AS01": {
+      "kind": "event",
+      "subject": "泵 A",
+      "predicate": "轉移",
+      "object": "樣品 S",
+      "direction": "subject_to_object",
+      "roles": {
+        "actor": "泵 A",
+        "tool": "工具 T",
+        "theme": "樣品 S",
+        "origin": "槽 X",
+        "destination": "槽 Y"
+      },
+      "time": "2030-01-01 09:00",
+      "instance": "transfer:2030-01-01",
+      "event_relations": [
+        {
+          "subject": "堵塞",
+          "predicate": "先於",
+          "object": "泵停止"
+        },
+        {
+          "subject": "堵塞",
+          "predicate": "造成",
+          "object": "泵停止"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "A",
+          "version": 1,
+          "span": "§1/date",
+          "quote": "2030-01-01",
+          "family": "A"
+        },
+        {
+          "source": "A",
+          "version": 1,
+          "span": "§1/transfer",
+          "quote": "09:00 泵 A 以工具 T 從槽 X 把樣品 S 送到槽 Y。",
+          "family": "A"
+        },
+        {
+          "source": "A",
+          "version": 1,
+          "span": "§1/time",
+          "quote": "堵塞使泵停止。",
+          "family": "A"
+        },
+        {
+          "source": "A",
+          "version": 1,
+          "span": "§1/cause",
+          "quote": "堵塞使泵停止。",
+          "family": "A"
+        },
+        {
+          "source": "B",
+          "version": 1,
+          "span": "§1/date",
+          "quote": "2030-01-02",
+          "family": "B"
+        },
+        {
+          "source": "B",
+          "version": 1,
+          "span": "§1/transfer",
+          "quote": "09:00 泵 A 以工具 T 從槽 X 把樣品 S 送到槽 Y。",
+          "family": "B"
+        },
+        {
+          "source": "B",
+          "version": 1,
+          "span": "§1/time",
+          "quote": "堵塞使泵停止。",
+          "family": "B"
+        },
+        {
+          "source": "B",
+          "version": 1,
+          "span": "§1/cause",
+          "quote": "堵塞使泵停止。",
+          "family": "B"
+        },
+        {
+          "source": "C",
+          "version": 1,
+          "span": "§1/date",
+          "quote": "2030-01-01",
+          "family": "C"
+        },
+        {
+          "source": "C",
+          "version": 1,
+          "span": "§1/transfer",
+          "quote": "09:00 由泵 A 使用工具 T 將樣品 S 自槽 X 移至槽 Y。",
+          "family": "C"
+        },
+        {
+          "source": "C",
+          "version": 1,
+          "span": "§1/time",
+          "quote": "泵因堵塞而停止。",
+          "family": "C"
+        },
+        {
+          "source": "C",
+          "version": 1,
+          "span": "§1/cause",
+          "quote": "泵因堵塞而停止。",
+          "family": "C"
+        }
+      ],
+      "source_versions": [
+        "A@1",
+        "B@1",
+        "C@1"
+      ],
+      "event_mentions": [
+        {
+          "document": "A",
+          "date": "2030-01-01",
+          "transfer_instance": "transfer:2030-01-01",
+          "description": "09:00 泵 A 以工具 T 從槽 X 把樣品 S 送到槽 Y"
+        },
+        {
+          "document": "B",
+          "date": "2030-01-02",
+          "transfer_instance": "transfer:2030-01-02",
+          "description": "09:00 泵 A 以工具 T 從槽 X 把樣品 S 送到槽 Y"
+        },
+        {
+          "document": "C",
+          "date": "2030-01-01",
+          "transfer_instance": "transfer:2030-01-01",
+          "description": "09:00 由泵 A 使用工具 T 將樣品 S 自槽 X 移至槽 Y"
+        }
+      ]
+    },
+    "AS02": {
+      "kind": "equation",
+      "subject": "體積流量 Q",
+      "predicate": "等於",
+      "object": "截面積 A 乘截面平均流速 v",
+      "direction": "subject_to_object",
+      "conditions": [
+        "穩態",
+        "不可壓縮"
+      ],
+      "assumptions": [
+        "v 為截面平均流速"
+      ],
+      "exceptions": [
+        "低溫只可用表 1 修正，不適用式(2)"
+      ],
+      "negation": [
+        "低溫不適用式(2)"
+      ],
+      "equation": [
+        "eq",
+        [
+          "var",
+          "Q"
+        ],
+        [
+          "mul",
+          [
+            "var",
+            "A"
+          ],
+          [
+            "var",
+            "v"
+          ]
+        ]
+      ],
+      "operators": [
+        "eq",
+        "mul"
+      ],
+      "variables": {
+        "Q": "體積流量",
+        "A": "截面積",
+        "v": "截面平均流速"
+      },
+      "units": {
+        "Q": [
+          "m³/s",
+          "L³ T⁻¹"
+        ],
+        "A": [
+          "m²",
+          "L²"
+        ],
+        "v": [
+          "m/s",
+          "L T⁻¹"
+        ],
+        "basis": "依定義推得，原文未列單位"
+      },
+      "equation_id": "式(2)",
+      "evidence": [
+        {
+          "source": "A",
+          "version": 1,
+          "span": "p.2 式(2)",
+          "quote": "Q=A v",
+          "family": "A"
+        },
+        {
+          "source": "A",
+          "version": 1,
+          "span": "p.2 前段",
+          "quote": "穩態不可壓縮，v 是截面平均流速，A 為截面積，Q 為體積流量",
+          "family": "A"
+        },
+        {
+          "source": "B",
+          "version": 1,
+          "span": "p.4",
+          "quote": "低溫只可用表 1 修正，不適用式(2)",
+          "family": "B"
+        }
+      ],
+      "source_versions": [
+        "A@1",
+        "B@1"
+      ]
+    },
+    "ED-E07": {
+      "kind": "scoped_rule",
+      "subject": "程序",
+      "predicate": "無需預熱",
+      "object": "一般",
+      "direction": "subject_to_object",
+      "conditions": [
+        "一般狀態（低溫除外）"
+      ],
+      "exceptions": [
+        "低溫時需預熱"
+      ],
+      "negation": [
+        "一般狀態不需預熱"
+      ],
+      "evidence": [
+        {
+          "source": "ED-E07",
+          "version": 1,
+          "span": "§1",
+          "quote": "一般不需預熱，唯低溫時需預熱",
+          "family": "ED-E07"
+        }
+      ],
+      "source_versions": [
+        "ED-E07@1"
+      ]
+    },
+    "OL-E09": {
+      "kind": "equation",
+      "subject": "導熱通量 q",
+      "predicate": "等於",
+      "object": "負熱導率乘溫度梯度",
+      "direction": "subject_to_object",
+      "equation": [
+        "eq",
+        [
+          "var",
+          "q"
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "var",
+              "k"
+            ],
+            [
+              "grad",
+              [
+                "var",
+                "T"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "operators": [
+        "eq",
+        "neg",
+        "mul",
+        "grad"
+      ],
+      "variables": {
+        "q": "導熱通量",
+        "k": "熱導率",
+        "T": "溫度"
+      },
+      "evidence": [
+        {
+          "source": "OL-E09",
+          "version": 1,
+          "span": "§1",
+          "quote": "導熱通量 q=−k∇T",
+          "family": "OL-E09"
+        }
+      ],
+      "source_versions": [
+        "OL-E09@1"
+      ]
+    }
+  },
+  "mutations": {
+    "negative_sign": {
+      "id": "OL-E09",
+      "set": {
+        "object": "熱導率乘溫度梯度",
+        "equation": [
+          "eq",
+          [
+            "var",
+            "q"
+          ],
+          [
+            "mul",
+            [
+              "var",
+              "k"
+            ],
+            [
+              "grad",
+              [
+                "var",
+                "T"
+              ]
+            ]
+          ]
+        ],
+        "operators": [
+          "eq",
+          "mul",
+          "grad"
+        ]
+      },
+      "samples": {
+        "k": 2,
+        "gradient_T": 3
+      }
+    },
+    "wrong_variable": {
+      "id": "AS02",
+      "set": {
+        "equation": [
+          "eq",
+          [
+            "var",
+            "Q"
+          ],
+          [
+            "mul",
+            [
+              "var",
+              "Q"
+            ],
+            [
+              "var",
+              "v"
+            ]
+          ]
+        ]
+      }
+    },
+    "universal_preheat": {
+      "id": "ED-E07",
+      "set": {
+        "conditions": [
+          "所有狀態"
+        ],
+        "exceptions": [],
+        "negation": [
+          "任何狀態均不需預熱"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "graphs": {
+    "chain": {
+      "directed": true,
+      "multigraph": false,
+      "nodes": [
+        {
+          "id": "a",
+          "title": "a"
+        },
+        {
+          "id": "b",
+          "title": "b"
+        },
+        {
+          "id": "c",
+          "title": "c"
+        }
+      ],
+      "links": [
+        {
+          "source": "a",
+          "target": "b"
+        },
+        {
+          "source": "b",
+          "target": "c"
+        }
+      ]
+    },
+    "empty": {
+      "directed": true,
+      "multigraph": false,
+      "nodes": [],
+      "links": []
+    },
+    "isolated_a": {
+      "directed": true,
+      "multigraph": false,
+      "nodes": [
+        {
+          "id": "a",
+          "title": "a"
+        }
+      ],
+      "links": []
+    },
+    "ab": {
+      "directed": true,
+      "multigraph": false,
+      "nodes": [
+        {
+          "id": "a",
+          "title": "a"
+        },
+        {
+          "id": "b",
+          "title": "b"
+        }
+      ],
+      "links": [
+        {
+          "source": "a",
+          "target": "b"
+        }
+      ]
+    },
+    "ac": {
+      "directed": true,
+      "multigraph": false,
+      "nodes": [
+        {
+          "id": "a",
+          "title": "a"
+        },
+        {
+          "id": "c",
+          "title": "c"
+        }
+      ],
+      "links": [
+        {
+          "source": "a",
+          "target": "c"
+        }
+      ]
+    },
+    "ba": {
+      "directed": true,
+      "multigraph": false,
+      "nodes": [
+        {
+          "id": "a",
+          "title": "a"
+        },
+        {
+          "id": "b",
+          "title": "b"
+        }
+      ],
+      "links": [
+        {
+          "source": "b",
+          "target": "a"
+        }
+      ]
+    },
+    "duplicate_tails": {
+      "directed": true,
+      "multigraph": false,
+      "nodes": [
+        {
+          "id": "a",
+          "title": "a"
+        },
+        {
+          "id": "b1",
+          "title": "b"
+        },
+        {
+          "id": "b2",
+          "title": "b"
+        }
+      ],
+      "links": [
+        {
+          "source": "a",
+          "target": "b1"
+        },
+        {
+          "source": "a",
+          "target": "b2"
+        }
+      ]
+    },
+    "duplicate_heads": {
+      "directed": true,
+      "multigraph": false,
+      "nodes": [
+        {
+          "id": "a1",
+          "title": "a"
+        },
+        {
+          "id": "a2",
+          "title": "a"
+        },
+        {
+          "id": "b",
+          "title": "b"
+        }
+      ],
+      "links": [
+        {
+          "source": "a1",
+          "target": "b"
+        },
+        {
+          "source": "a2",
+          "target": "b"
+        }
+      ]
+    }
+  },
+  "vector_banks": {
+    "orthogonal": {
+      "a": [
+        1,
+        0,
+        0
+      ],
+      "b": [
+        0,
+        1,
+        0
+      ],
+      "c": [
+        0,
+        0,
+        1
+      ]
+    },
+    "near_wrong": {
+      "a": [
+        1,
+        0,
+        0
+      ],
+      "b": [
+        0,
+        1,
+        0
+      ],
+      "c": [
+        0,
+        0.8,
+        0.6
+      ]
+    },
+    "threshold": {
+      "a": [
+        1,
+        0,
+        0
+      ],
+      "b": [
+        0,
+        1,
+        0
+      ],
+      "c": [
+        0,
+        0.436,
+        0.899946665086326
+      ]
+    },
+    "negative": {
+      "a": [
+        1,
+        0,
+        0
+      ],
+      "b": [
+        0,
+        1,
+        0
+      ],
+      "c": [
+        0,
+        -0.8,
+        0.6
+      ]
+    },
+    "near_reverse": {
+      "a": [
+        1,
+        0,
+        0
+      ],
+      "b": [
+        0.8,
+        0.6,
+        0
+      ],
+      "c": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "threshold": 0.436,
+  "standalone_snapshot_threshold": 0.9,
+  "arms": [
+    {
+      "id": "OL-B01",
+      "arm": "identical",
+      "pred": "chain",
+      "ref": "chain",
+      "vectors": "orthogonal"
+    },
+    {
+      "id": "OL-B03",
+      "arm": "empty_prediction",
+      "pred": "empty",
+      "ref": "chain",
+      "vectors": "orthogonal"
+    },
+    {
+      "id": "OL-B03",
+      "arm": "both_empty",
+      "pred": "empty",
+      "ref": "empty",
+      "vectors": "orthogonal"
+    },
+    {
+      "id": "OL-B03",
+      "arm": "isolated_prediction",
+      "pred": "isolated_a",
+      "ref": "chain",
+      "vectors": "orthogonal"
+    },
+    {
+      "id": "OL-S04",
+      "arm": "duplicate_concept",
+      "pred": "duplicate_tails",
+      "ref": "ab",
+      "vectors": "orthogonal"
+    },
+    {
+      "id": "OL-S04",
+      "arm": "shared_head_alignment",
+      "pred": "duplicate_tails",
+      "ref": "duplicate_heads",
+      "vectors": "orthogonal"
+    },
+    {
+      "id": "OL-S06",
+      "arm": "near_wrong_parent",
+      "pred": "ac",
+      "ref": "ab",
+      "vectors": "near_wrong"
+    },
+    {
+      "id": "OL-S06",
+      "arm": "exact_threshold",
+      "pred": "ac",
+      "ref": "ab",
+      "vectors": "threshold",
+      "endpoint_override": {
+        "tail": [
+          [
+            0.436
+          ]
+        ]
+      }
+    },
+    {
+      "id": "OL-S06",
+      "arm": "negative_similarity",
+      "pred": "ac",
+      "ref": "ab",
+      "vectors": "negative"
+    },
+    {
+      "id": "OL-T01",
+      "arm": "orthogonal_reverse",
+      "pred": "ba",
+      "ref": "ab",
+      "vectors": "orthogonal"
+    },
+    {
+      "id": "OL-T01",
+      "arm": "similar_reverse",
+      "pred": "ba",
+      "ref": "ab",
+      "vectors": "near_reverse"
+    }
+  ]
+}

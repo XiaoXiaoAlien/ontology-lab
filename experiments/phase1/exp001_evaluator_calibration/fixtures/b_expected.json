@@ -1,0 +1,128 @@
+[
+  {
+    "arm": "both_predictions",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "同時輸出反向真對稱及錯的方向邊，對稱補邊讓同一個語意關係佔兩票。",
+    "observed": {
+      "exact_directed": {
+        "prf": [
+          0,
+          0,
+          0
+        ],
+        "denominator": {
+          "pred": 2,
+          "ref": 2
+        },
+        "status": "SCORED",
+        "intersection": []
+      },
+      "symmetric_expansion": {
+        "prf": [
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        "denominator": {
+          "pred": 3,
+          "ref": 3
+        },
+        "status": "SCORED",
+        "intersection": [
+          [
+            "A",
+            "disjointWith",
+            "B"
+          ],
+          [
+            "B",
+            "disjointWith",
+            "A"
+          ]
+        ]
+      },
+      "symmetric_group_deduplication": {
+        "prf": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "denominator": {
+          "pred": 2,
+          "ref": 2
+        },
+        "status": "SCORED",
+        "intersection": [
+          [
+            "A",
+            "disjointWith",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "arm": "symmetric_only",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "同一預測的補邊與對稱群去重，召回分母及分子不同。",
+    "observed": {
+      "exact_directed": {
+        "prf": [
+          0,
+          0,
+          0
+        ],
+        "denominator": {
+          "pred": 1,
+          "ref": 2
+        },
+        "status": "SCORED",
+        "intersection": []
+      },
+      "symmetric_expansion": {
+        "prf": [
+          1,
+          0.6666666666666666,
+          0.8
+        ],
+        "denominator": {
+          "pred": 2,
+          "ref": 3
+        },
+        "status": "SCORED",
+        "intersection": [
+          [
+            "A",
+            "disjointWith",
+            "B"
+          ],
+          [
+            "B",
+            "disjointWith",
+            "A"
+          ]
+        ]
+      },
+      "symmetric_group_deduplication": {
+        "prf": [
+          1,
+          0.5,
+          0.6666666666666666
+        ],
+        "denominator": {
+          "pred": 1,
+          "ref": 2
+        },
+        "status": "SCORED",
+        "intersection": [
+          [
+            "A",
+            "disjointWith",
+            "B"
+          ]
+        ]
+      }
+    }
+  }
+]

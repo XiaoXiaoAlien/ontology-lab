@@ -1,0 +1,132 @@
+{
+  "canonicalization": {
+    "schema": {
+      "依賴": "結構應力依賴結構阻尼"
+    },
+    "target": "依賴",
+    "ranked": [
+      "依賴"
+    ],
+    "fixed_responses": {
+      "fluid": null,
+      "structure": "A"
+    },
+    "claims": [
+      {
+        "id": "fluid",
+        "triple": [
+          "流體力",
+          "依賴",
+          "阻尼"
+        ],
+        "sense": "黏滯阻尼",
+        "context": "流體",
+        "evidence": {
+          "source": "fluid",
+          "version": 1,
+          "span": "§1",
+          "quote": "流體力取決於黏滯阻尼",
+          "family": "fluid"
+        }
+      },
+      {
+        "id": "structure",
+        "triple": [
+          "結構應力",
+          "依賴",
+          "結構阻尼"
+        ],
+        "sense": "結構阻尼",
+        "context": "結構",
+        "evidence": {
+          "source": "structure",
+          "version": 1,
+          "span": "§1",
+          "quote": "結構應力取決於結構阻尼",
+          "family": "structure"
+        }
+      }
+    ]
+  },
+  "lifecycle": {
+    "claims": [
+      {
+        "id": "b1",
+        "mode": "B",
+        "mpa": 8,
+        "evidence": {
+          "source": "A",
+          "version": 1,
+          "span": "§1",
+          "quote": "模式 B 上限8 MPa",
+          "family": "A"
+        }
+      },
+      {
+        "id": "a1",
+        "mode": "A",
+        "mpa": 12,
+        "evidence": {
+          "source": "B",
+          "version": 1,
+          "span": "§1",
+          "quote": "模式 A 上限12 MPa",
+          "family": "B"
+        }
+      },
+      {
+        "id": "b2",
+        "mode": "B",
+        "mpa": 9,
+        "evidence": {
+          "source": "A",
+          "version": 2,
+          "span": "§1",
+          "quote": "模式 B 上限9 MPa",
+          "family": "A"
+        }
+      }
+    ],
+    "mapping": {
+      "id": "m1",
+      "from": "b1",
+      "to": "a1",
+      "target_predicate": "上限",
+      "definition": "指定模式的最大值"
+    },
+    "derived": [
+      {
+        "id": "old_alert",
+        "dependencies": [
+          "b1"
+        ],
+        "kind": "依舊 B 上限推導的告警"
+      },
+      {
+        "id": "alert_view",
+        "dependencies": [
+          "old_alert",
+          "m1"
+        ],
+        "kind": "告警索引衍生項"
+      }
+    ],
+    "correction": {
+      "retract_mapping": "m1",
+      "supersede": "b1",
+      "replacement": "b2"
+    },
+    "orders": [
+      [
+        "b1",
+        "a1",
+        "b2"
+      ],
+      [
+        "a1",
+        "b1",
+        "b2"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "experiment": "EXP001",
+  "version": "1.0.0",
+  "frozen_on": "2026-12-12",
+  "tolerance": 0.000001,
+  "environment": {
+    "python": "3.9.0",
+    "implementation": "CPython",
+    "os": "Windows-10-10.0.26100-SP0",
+    "architecture": "AMD64",
+    "compute": "CPU",
+    "required_packages": [],
+    "inspected_system_packages": {
+      "numpy": "2.0.2",
+      "scipy": null,
+      "networkx": null,
+      "torch": null,
+      "torch-geometric": null,
+      "graph-tool": null
+    },
+    "inspected_bundled_python": {
+      "python": "3.12.14",
+      "numpy": "2.3.5",
+      "scipy": null,
+      "networkx": null
+    }
+  },
+  "algorithm_versions": {
+    "A": [
+      "PAPER_SPEC@1.0.0",
+      "SNAPSHOT_BEHAVIOR@1.0.0",
+      "PROJECT_VARIANT@1.0.0"
+    ],
+    "B": [
+      "PROJECT_VARIANT@1.0.0"
+    ],
+    "C": [
+      "PROJECT_VARIANT@1.0.0"
+    ]
+  },
+  "provenance": {
+    "P002": {
+      "paper": "arXiv:2410.23584v1",
+      "method": "p.6 §4.2",
+      "snapshot": "ollm-master.zip",
+      "comment": "3904977dda7cbab894b090d6f8f54d1afdf972e9",
+      "sha256": "275d5a766a50f6c510a98443205c47d8958b91b261d61bd5b7dc94fe390f0160",
+      "code": "ollm/eval/graph_metrics.py L37–40, L119–207; ollm/eval/test_metrics.py L80–94"
+    },
+    "P003": {
+      "paper": "10.52825/ocp.v6i.2913",
+      "method": "p.6 §2.3",
+      "scorer": "UNVERIFIED"
+    }
+  },
+  "definitions": {
+    "orientation": "Directed parent -> child, row=prediction, column=reference. Relation triples retain subject, predicate, object.",
+    "literal": "Exact set of ordered endpoint labels, no closure. PAPER_SPEC and PROJECT_VARIANT expose undefined ratios; SNAPSHOT_BEHAVIOR gates only on zero graph nodes then uses ordinary division.",
+    "fuzzy": "Separate head and tail cutoffs. PAPER_SPEC > 0.436; SNAPSHOT_BEHAVIOR >= 0.436, also standalone default >= 0.9. Count matched rows and columns without a one-to-one restriction.",
+    "continuous": "Maximum fixed-cardinality assignment with min(head cosine, tail cosine). Total raw similarity divided by each edge count. Rank ties use lexicographically earliest assignment only as independent reporting convention.",
+    "symmetric": "DR02 exact directional sets, bilateral expansion of approved symmetric labels, and per-symmetric-group canonical deduplication; anonymous P003 scorer not executed.",
+    "evidence": "Exact claim identity and closed-gold match, Unicode code point pointer validation, source/domain annotations and acceptance policy applied in the offline harness. No semantic inference from word occurrence.",
+    "zero": "Preserve snapshot zero guards / exception. Undefined ratios are null with NOT_APPLICABLE in paper/diagnostic variants; defined counterpart without matches may be 0. F1 is null when either ratio is undefined."
+  },
+  "units": {
+    "A": {
+      "ids": [
+        "OL-B01",
+        "OL-B03",
+        "OL-S04",
+        "OL-S06",
+        "OL-T01"
+      ],
+      "arms": 11
+    },
+    "B": {
+      "ids": [
+        "DR02"
+      ],
+      "arms": 2
+    },
+    "C": {
+      "ids": [
+        "OL-E13",
+        "OL-E14",
+        "DR01"
+      ],
+      "arms": 8
+    }
+  },
+  "remaining_original_ids": 65,
+  "input_hashes": {
+    "fixtures/a_expected.json": "74cf2851f52ad85cb86f39e9fff14119e400d015fef663f82ca5f6dc69315ea4",
+    "fixtures/a_graph_inputs.json": "4e918775a63a3e2a585e6ed5a3ffcefe18bb6742fa991173d6dfb68246799e86",
+    "fixtures/b_expected.json": "21083b55c95bfdef04885a7e3b43a8bd5c58800d999de62ebf95ce34afffb76b",
+    "fixtures/b_relation_inputs.json": "a962b63c17c4f4fff7fa53b2e2ca41463206efc7a719965e94ce2c3d97fbd2d2",
+    "fixtures/c_evidence_inputs.json": "f7a793383a0248fbac0e5193b6ff24c227687446de40bd7139ad64f627bbd68d",
+    "fixtures/c_evidence_oracle.json": "532ec5b936d40b01b1326696647666e865fc45246a470122aebaf70aa8878a66",
+    "fixtures/c_expected.json": "a0101056d1c3abdc356d90c426fcd15301c65d5687b2be4c86e455233d79c347"
+  }
+}

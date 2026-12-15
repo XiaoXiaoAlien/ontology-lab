@@ -1,0 +1,90 @@
+{
+  "root": "Main topic classifications",
+  "paths": [
+    {
+      "id": "D",
+      "hierarchy": "Main topic classifications -> a -> b\nMain topic classifications -> a -> b"
+    },
+    {
+      "id": "D",
+      "hierarchy": "Main topic classifications -> a -> b"
+    }
+  ],
+  "pruning": [
+    {
+      "edges": [
+        [
+          "a",
+          "b",
+          8
+        ],
+        [
+          "a",
+          "c",
+          2
+        ]
+      ],
+      "alpha": 0,
+      "p": 0.75
+    },
+    {
+      "edges": [
+        [
+          "a",
+          "b",
+          99
+        ],
+        [
+          "a",
+          "c",
+          1
+        ]
+      ],
+      "alpha": 0.5,
+      "p": 1
+    }
+  ],
+  "rare": {
+    "edge": [
+      "a",
+      "c"
+    ],
+    "support": "SUPPORTED",
+    "important": true
+  },
+  "frequent": {
+    "edge": [
+      "a",
+      "b"
+    ],
+    "support": "INSUFFICIENT_EVIDENCE"
+  },
+  "evidence": {
+    "triple": [
+      "P",
+      "包含",
+      "Q"
+    ],
+    "schema": {
+      "包含": "主體的子件含受體"
+    },
+    "occurrences": [
+      {
+        "record": "row1",
+        "source": "A",
+        "version": 1,
+        "span": "§1",
+        "quote": "P 包含 Q",
+        "family": "A"
+      },
+      {
+        "record": "row2",
+        "source": "A",
+        "version": 1,
+        "span": "§1",
+        "quote": "P 包含 Q",
+        "family": "A"
+      }
+    ]
+  }
+}

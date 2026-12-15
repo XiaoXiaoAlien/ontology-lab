@@ -1,0 +1,1295 @@
+{
+  "A": [
+    {
+      "id": "OL-T03",
+      "arm": "snapshot_one",
+      "method": "SNAPSHOT_BEHAVIOR",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "weights": [
+          1,
+          1
+        ],
+        "document_links": 0,
+        "records": 1,
+        "paths": 2
+      }
+    },
+    {
+      "id": "OL-T03",
+      "arm": "snapshot_duplicate_record",
+      "method": "SNAPSHOT_BEHAVIOR",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "weights": [
+          2,
+          2
+        ],
+        "document_links": 0,
+        "records": 2,
+        "paths": 3
+      }
+    },
+    {
+      "id": "OL-T03",
+      "arm": "paper_duplicate_record",
+      "method": "PAPER_SPEC",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "weights": [
+          2,
+          2
+        ],
+        "per_record_votes": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "id": "OL-T03",
+      "arm": "project_support_ledger",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "weights": [
+          1,
+          1
+        ],
+        "document_links": 2,
+        "records": 2,
+        "paths": 3,
+        "edge_occurrences": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OL-T04",
+      "arm": "relative_paper",
+      "method": "PAPER_SPEC",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "retained": [
+          "b"
+        ],
+        "deleted": [
+          "c"
+        ],
+        "rare_recall": [
+          0,
+          1
+        ],
+        "unsupported_retained": [
+          1,
+          1
+        ],
+        "synthetic_root_edges": 0
+      }
+    },
+    {
+      "id": "OL-T04",
+      "arm": "relative_snapshot",
+      "method": "SNAPSHOT_BEHAVIOR",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "retained": [],
+        "deleted": [
+          "b",
+          "c"
+        ],
+        "rare_recall": [
+          0,
+          1
+        ],
+        "unsupported_retained": [
+          0,
+          1
+        ],
+        "synthetic_root_edges": 0
+      }
+    },
+    {
+      "id": "OL-T04",
+      "arm": "relative_project",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "retained": [
+          "c"
+        ],
+        "deleted": [
+          "b"
+        ],
+        "rare_recall": [
+          1,
+          1
+        ],
+        "unsupported_retained": [
+          0,
+          1
+        ],
+        "synthetic_root_edges": 0
+      }
+    },
+    {
+      "id": "OL-T04",
+      "arm": "global_paper",
+      "method": "PAPER_SPEC",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "retained": [
+          "b"
+        ],
+        "deleted": [
+          "c"
+        ],
+        "rare_recall": [
+          0,
+          1
+        ],
+        "unsupported_retained": [
+          1,
+          1
+        ],
+        "synthetic_root_edges": 0
+      }
+    },
+    {
+      "id": "OL-T04",
+      "arm": "global_snapshot",
+      "method": "SNAPSHOT_BEHAVIOR",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "retained": [
+          "b"
+        ],
+        "deleted": [
+          "c"
+        ],
+        "rare_recall": [
+          0,
+          1
+        ],
+        "unsupported_retained": [
+          1,
+          1
+        ],
+        "synthetic_root_edges": 1
+      }
+    },
+    {
+      "id": "OL-T04",
+      "arm": "global_project",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "retained": [
+          "b",
+          "c"
+        ],
+        "deleted": [],
+        "rare_recall": [
+          1,
+          1
+        ],
+        "unsupported_retained": [
+          1,
+          1
+        ],
+        "synthetic_root_edges": 0
+      }
+    },
+    {
+      "id": "ED-L02",
+      "arm": "same_document_same_span",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "single": [
+          1,
+          1,
+          1
+        ],
+        "duplicate": [
+          2,
+          1,
+          1
+        ],
+        "unique_invariant": true
+      }
+    }
+  ],
+  "B": [
+    {
+      "id": "ED-S04",
+      "arm": "edc_name_shortcut",
+      "method": "SNAPSHOT_BEHAVIOR",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "false_merge": [
+          1,
+          1
+        ],
+        "missed_merge": [
+          0,
+          1
+        ],
+        "shortcut_calls": 2,
+        "verifier_calls": 0,
+        "empty_candidates": 2,
+        "source_claims_read_back": 0,
+        "ordered_arguments": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "id": "ED-S04",
+      "arm": "context_and_history",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "false_merge": [
+          0,
+          1
+        ],
+        "missed_merge": [
+          0,
+          1
+        ],
+        "shortcut_calls": 0,
+        "verifier_calls": 2,
+        "empty_candidates": 0,
+        "source_claims_read_back": 2,
+        "ordered_arguments": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "id": "ED-L05",
+      "arm": "injected_merge",
+      "method": "PROJECT_VARIANT",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "false_scope_merges": [
+          1,
+          1
+        ],
+        "active_map_count": 1,
+        "visible_derived": 2,
+        "historical_claims": 2
+      }
+    },
+    {
+      "id": "ED-L05",
+      "arm": "retract_and_rebuild",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "active": {
+          "A": 12,
+          "B": 9
+        },
+        "retraction_correct": [
+          2,
+          2
+        ],
+        "stale_derived": [
+          0,
+          2
+        ],
+        "pending_derived": [
+          "alert_view",
+          "old_alert"
+        ],
+        "unaffected": [
+          1,
+          1
+        ],
+        "history_claims": [
+          3,
+          3
+        ],
+        "history_mappings": [
+          1,
+          1
+        ],
+        "history_verdicts": [
+          10,
+          10
+        ],
+        "revalidate": [
+          "alert_view",
+          "b2",
+          "old_alert"
+        ],
+        "rebuild_equal": true,
+        "order_invariant": true
+      }
+    }
+  ],
+  "C": [
+    {
+      "id": "AS01",
+      "arm": "snapshot_forward",
+      "method": "SNAPSHOT_BEHAVIOR",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "records": 3,
+        "csv_event_edge_rows": 6,
+        "csv_participation_rows": 15,
+        "csv_event_nodes": 4,
+        "csv_passages": 2,
+        "csv_fact_evidence": 0,
+        "graph_event_nodes": 4,
+        "graph_event_edges": 1,
+        "graph_participant_edges": 10,
+        "structured_roles": [
+          0,
+          10
+        ],
+        "event_identity_pairs": [
+          1,
+          3
+        ],
+        "false_merge": [
+          1,
+          2
+        ],
+        "missed_merge": [
+          1,
+          1
+        ],
+        "typed_direction": [
+          1,
+          4
+        ],
+        "predicate_kinds": [
+          "先於"
+        ],
+        "first_mention_source": "A_or_B",
+        "evidence": [
+          0,
+          12
+        ],
+        "unique_evidence": 0,
+        "independent_sources": 0,
+        "occurrence_date_nodes": 0,
+        "concept_links": 1,
+        "changed_from_forward": false
+      }
+    },
+    {
+      "id": "AS01",
+      "arm": "project_forward",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "records": 3,
+        "csv_event_edge_rows": 6,
+        "csv_participation_rows": 15,
+        "csv_event_nodes": 6,
+        "csv_passages": 3,
+        "csv_fact_evidence": 12,
+        "graph_event_nodes": 6,
+        "graph_event_edges": 4,
+        "graph_participant_edges": 10,
+        "structured_roles": [
+          10,
+          10
+        ],
+        "event_identity_pairs": [
+          3,
+          3
+        ],
+        "false_merge": [
+          0,
+          2
+        ],
+        "missed_merge": [
+          0,
+          1
+        ],
+        "typed_direction": [
+          4,
+          4
+        ],
+        "predicate_kinds": [
+          "先於",
+          "造成"
+        ],
+        "evidence": [
+          12,
+          12
+        ],
+        "unique_evidence": 12,
+        "independent_sources": 3,
+        "occurrence_date_nodes": 6,
+        "concept_links": 1,
+        "changed_from_forward": false
+      }
+    },
+    {
+      "id": "AS01",
+      "arm": "snapshot_reversed",
+      "method": "SNAPSHOT_BEHAVIOR",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "records": 3,
+        "csv_event_edge_rows": 6,
+        "csv_participation_rows": 15,
+        "csv_event_nodes": 4,
+        "csv_passages": 2,
+        "csv_fact_evidence": 0,
+        "graph_event_nodes": 4,
+        "graph_event_edges": 1,
+        "graph_participant_edges": 10,
+        "structured_roles": [
+          0,
+          10
+        ],
+        "event_identity_pairs": [
+          1,
+          3
+        ],
+        "false_merge": [
+          1,
+          2
+        ],
+        "missed_merge": [
+          1,
+          1
+        ],
+        "typed_direction": [
+          1,
+          4
+        ],
+        "predicate_kinds": [
+          "造成"
+        ],
+        "first_mention_source": "C",
+        "evidence": [
+          0,
+          12
+        ],
+        "unique_evidence": 0,
+        "independent_sources": 0,
+        "occurrence_date_nodes": 0,
+        "concept_links": 1,
+        "changed_from_forward": true
+      }
+    },
+    {
+      "id": "AS01",
+      "arm": "project_reversed",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "records": 3,
+        "csv_event_edge_rows": 6,
+        "csv_participation_rows": 15,
+        "csv_event_nodes": 6,
+        "csv_passages": 3,
+        "csv_fact_evidence": 12,
+        "graph_event_nodes": 6,
+        "graph_event_edges": 4,
+        "graph_participant_edges": 10,
+        "structured_roles": [
+          10,
+          10
+        ],
+        "event_identity_pairs": [
+          3,
+          3
+        ],
+        "false_merge": [
+          0,
+          2
+        ],
+        "missed_merge": [
+          0,
+          1
+        ],
+        "typed_direction": [
+          4,
+          4
+        ],
+        "predicate_kinds": [
+          "先於",
+          "造成"
+        ],
+        "evidence": [
+          12,
+          12
+        ],
+        "unique_evidence": 12,
+        "independent_sources": 3,
+        "occurrence_date_nodes": 6,
+        "concept_links": 1,
+        "changed_from_forward": false
+      }
+    },
+    {
+      "id": "AS01",
+      "arm": "snapshot_duplicate",
+      "method": "SNAPSHOT_BEHAVIOR",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "records": 4,
+        "csv_event_edge_rows": 8,
+        "csv_participation_rows": 20,
+        "csv_event_nodes": 4,
+        "csv_passages": 2,
+        "csv_fact_evidence": 0,
+        "graph_event_nodes": 4,
+        "graph_event_edges": 1,
+        "graph_participant_edges": 10,
+        "structured_roles": [
+          0,
+          10
+        ],
+        "event_identity_pairs": [
+          1,
+          3
+        ],
+        "false_merge": [
+          1,
+          2
+        ],
+        "missed_merge": [
+          1,
+          1
+        ],
+        "typed_direction": [
+          1,
+          4
+        ],
+        "predicate_kinds": [
+          "先於"
+        ],
+        "first_mention_source": "A_or_B",
+        "evidence": [
+          0,
+          12
+        ],
+        "unique_evidence": 0,
+        "independent_sources": 0,
+        "occurrence_date_nodes": 0,
+        "concept_links": 1,
+        "changed_from_forward": false
+      }
+    },
+    {
+      "id": "AS01",
+      "arm": "project_duplicate",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "records": 4,
+        "csv_event_edge_rows": 8,
+        "csv_participation_rows": 20,
+        "csv_event_nodes": 6,
+        "csv_passages": 3,
+        "csv_fact_evidence": 12,
+        "graph_event_nodes": 6,
+        "graph_event_edges": 4,
+        "graph_participant_edges": 10,
+        "structured_roles": [
+          10,
+          10
+        ],
+        "event_identity_pairs": [
+          3,
+          3
+        ],
+        "false_merge": [
+          0,
+          2
+        ],
+        "missed_merge": [
+          0,
+          1
+        ],
+        "typed_direction": [
+          4,
+          4
+        ],
+        "predicate_kinds": [
+          "先於",
+          "造成"
+        ],
+        "evidence": [
+          12,
+          12
+        ],
+        "unique_evidence": 12,
+        "independent_sources": 3,
+        "occurrence_date_nodes": 6,
+        "concept_links": 1,
+        "changed_from_forward": false
+      }
+    },
+    {
+      "id": "AS01",
+      "arm": "project_unsupported_cause",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "unconfirmed": 1,
+        "accepted_causal_pointers": 2,
+        "unconfirmed_in_accepted": false,
+        "temporal_pointers": 3,
+        "accepted_causal_edges": 2
+      }
+    },
+    {
+      "id": "AS01",
+      "arm": "snapshot_record_order",
+      "method": "SNAPSHOT_BEHAVIOR",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "records": 3,
+        "csv_event_edge_rows": 6,
+        "csv_participation_rows": 15,
+        "csv_event_nodes": 4,
+        "csv_passages": 2,
+        "csv_fact_evidence": 0,
+        "graph_event_nodes": 4,
+        "graph_event_edges": 1,
+        "graph_participant_edges": 10,
+        "structured_roles": [
+          0,
+          10
+        ],
+        "event_identity_pairs": [
+          1,
+          3
+        ],
+        "false_merge": [
+          1,
+          2
+        ],
+        "missed_merge": [
+          1,
+          1
+        ],
+        "typed_direction": [
+          1,
+          4
+        ],
+        "predicate_kinds": [
+          "先於"
+        ],
+        "first_mention_source": "C",
+        "evidence": [
+          0,
+          12
+        ],
+        "unique_evidence": 0,
+        "independent_sources": 0,
+        "occurrence_date_nodes": 0,
+        "concept_links": 1,
+        "changed_from_forward": true
+      }
+    },
+    {
+      "id": "AS01",
+      "arm": "snapshot_predicate_order",
+      "method": "SNAPSHOT_BEHAVIOR",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "records": 3,
+        "csv_event_edge_rows": 6,
+        "csv_participation_rows": 15,
+        "csv_event_nodes": 4,
+        "csv_passages": 2,
+        "csv_fact_evidence": 0,
+        "graph_event_nodes": 4,
+        "graph_event_edges": 1,
+        "graph_participant_edges": 10,
+        "structured_roles": [
+          0,
+          10
+        ],
+        "event_identity_pairs": [
+          1,
+          3
+        ],
+        "false_merge": [
+          1,
+          2
+        ],
+        "missed_merge": [
+          1,
+          1
+        ],
+        "typed_direction": [
+          1,
+          4
+        ],
+        "predicate_kinds": [
+          "造成"
+        ],
+        "first_mention_source": "A_or_B",
+        "evidence": [
+          0,
+          12
+        ],
+        "unique_evidence": 0,
+        "independent_sources": 0,
+        "occurrence_date_nodes": 0,
+        "concept_links": 1,
+        "changed_from_forward": true
+      }
+    }
+  ],
+  "D": [
+    {
+      "id": "AS01",
+      "arm": "spo",
+      "method": "PROJECT_VARIANT",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "text": [
+          11,
+          11
+        ],
+        "structured": [
+          4,
+          11
+        ],
+        "exact_fields": [
+          "direction",
+          "object",
+          "predicate",
+          "subject"
+        ],
+        "source_pointer_recovery": [
+          0,
+          12
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "AS01",
+      "arm": "event",
+      "method": "PROJECT_VARIANT",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "text": [
+          11,
+          11
+        ],
+        "structured": [
+          9,
+          11
+        ],
+        "exact_fields": [
+          "direction",
+          "event_mentions",
+          "event_relations",
+          "instance",
+          "object",
+          "predicate",
+          "roles",
+          "subject",
+          "time"
+        ],
+        "source_pointer_recovery": [
+          0,
+          12
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "AS01",
+      "arm": "qualified",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "text": [
+          11,
+          11
+        ],
+        "structured": [
+          11,
+          11
+        ],
+        "exact_fields": [
+          "direction",
+          "event_mentions",
+          "event_relations",
+          "evidence",
+          "instance",
+          "object",
+          "predicate",
+          "roles",
+          "source_versions",
+          "subject",
+          "time"
+        ],
+        "source_pointer_recovery": [
+          12,
+          12
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "AS01",
+      "arm": "nary",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "text": [
+          11,
+          11
+        ],
+        "structured": [
+          11,
+          11
+        ],
+        "exact_fields": [
+          "direction",
+          "event_mentions",
+          "event_relations",
+          "evidence",
+          "instance",
+          "object",
+          "predicate",
+          "roles",
+          "source_versions",
+          "subject",
+          "time"
+        ],
+        "source_pointer_recovery": [
+          12,
+          12
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "AS02",
+      "arm": "spo",
+      "method": "PROJECT_VARIANT",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "text": [
+          15,
+          15
+        ],
+        "structured": [
+          4,
+          15
+        ],
+        "exact_fields": [
+          "direction",
+          "object",
+          "predicate",
+          "subject"
+        ],
+        "source_pointer_recovery": [
+          0,
+          3
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "AS02",
+      "arm": "event",
+      "method": "PROJECT_VARIANT",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "text": [
+          15,
+          15
+        ],
+        "structured": [
+          4,
+          15
+        ],
+        "exact_fields": [
+          "direction",
+          "object",
+          "predicate",
+          "subject"
+        ],
+        "source_pointer_recovery": [
+          0,
+          3
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "AS02",
+      "arm": "qualified",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "text": [
+          15,
+          15
+        ],
+        "structured": [
+          15,
+          15
+        ],
+        "exact_fields": [
+          "assumptions",
+          "conditions",
+          "direction",
+          "equation",
+          "equation_id",
+          "evidence",
+          "exceptions",
+          "negation",
+          "object",
+          "operators",
+          "predicate",
+          "source_versions",
+          "subject",
+          "units",
+          "variables"
+        ],
+        "source_pointer_recovery": [
+          3,
+          3
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "AS02",
+      "arm": "nary",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "text": [
+          15,
+          15
+        ],
+        "structured": [
+          15,
+          15
+        ],
+        "exact_fields": [
+          "assumptions",
+          "conditions",
+          "direction",
+          "equation",
+          "equation_id",
+          "evidence",
+          "exceptions",
+          "negation",
+          "object",
+          "operators",
+          "predicate",
+          "source_versions",
+          "subject",
+          "units",
+          "variables"
+        ],
+        "source_pointer_recovery": [
+          3,
+          3
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "ED-E07",
+      "arm": "spo",
+      "method": "PROJECT_VARIANT",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "text": [
+          9,
+          9
+        ],
+        "structured": [
+          4,
+          9
+        ],
+        "exact_fields": [
+          "direction",
+          "object",
+          "predicate",
+          "subject"
+        ],
+        "source_pointer_recovery": [
+          0,
+          1
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "ED-E07",
+      "arm": "event",
+      "method": "PROJECT_VARIANT",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "text": [
+          9,
+          9
+        ],
+        "structured": [
+          4,
+          9
+        ],
+        "exact_fields": [
+          "direction",
+          "object",
+          "predicate",
+          "subject"
+        ],
+        "source_pointer_recovery": [
+          0,
+          1
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "ED-E07",
+      "arm": "qualified",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "text": [
+          9,
+          9
+        ],
+        "structured": [
+          9,
+          9
+        ],
+        "exact_fields": [
+          "conditions",
+          "direction",
+          "evidence",
+          "exceptions",
+          "negation",
+          "object",
+          "predicate",
+          "source_versions",
+          "subject"
+        ],
+        "source_pointer_recovery": [
+          1,
+          1
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "ED-E07",
+      "arm": "nary",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "text": [
+          9,
+          9
+        ],
+        "structured": [
+          9,
+          9
+        ],
+        "exact_fields": [
+          "conditions",
+          "direction",
+          "evidence",
+          "exceptions",
+          "negation",
+          "object",
+          "predicate",
+          "source_versions",
+          "subject"
+        ],
+        "source_pointer_recovery": [
+          1,
+          1
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "OL-E09",
+      "arm": "spo",
+      "method": "PROJECT_VARIANT",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "text": [
+          9,
+          9
+        ],
+        "structured": [
+          4,
+          9
+        ],
+        "exact_fields": [
+          "direction",
+          "object",
+          "predicate",
+          "subject"
+        ],
+        "source_pointer_recovery": [
+          0,
+          1
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "OL-E09",
+      "arm": "event",
+      "method": "PROJECT_VARIANT",
+      "status": "EXPECTED_LIMITATION",
+      "expect": {
+        "text": [
+          9,
+          9
+        ],
+        "structured": [
+          4,
+          9
+        ],
+        "exact_fields": [
+          "direction",
+          "object",
+          "predicate",
+          "subject"
+        ],
+        "source_pointer_recovery": [
+          0,
+          1
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "OL-E09",
+      "arm": "qualified",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "text": [
+          9,
+          9
+        ],
+        "structured": [
+          9,
+          9
+        ],
+        "exact_fields": [
+          "direction",
+          "equation",
+          "evidence",
+          "object",
+          "operators",
+          "predicate",
+          "source_versions",
+          "subject",
+          "variables"
+        ],
+        "source_pointer_recovery": [
+          1,
+          1
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "OL-E09",
+      "arm": "nary",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "text": [
+          9,
+          9
+        ],
+        "structured": [
+          9,
+          9
+        ],
+        "exact_fields": [
+          "direction",
+          "equation",
+          "evidence",
+          "object",
+          "operators",
+          "predicate",
+          "source_versions",
+          "subject",
+          "variables"
+        ],
+        "source_pointer_recovery": [
+          1,
+          1
+        ],
+        "external_sidecar": false
+      }
+    },
+    {
+      "id": "OL-E09",
+      "arm": "dropped_negative_sign",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "detected": [
+          "equation",
+          "object",
+          "operators"
+        ],
+        "expected_q": -6,
+        "observed_q": 6,
+        "direction_reversed": true,
+        "cited_text_mismatch": true,
+        "source_pointer_preserved": true
+      }
+    },
+    {
+      "id": "AS02",
+      "arm": "incorrect_variable_binding",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "detected": [
+          "equation"
+        ],
+        "joint_evidence": [
+          3,
+          3
+        ],
+        "input_variables_preserved": false
+      }
+    },
+    {
+      "id": "ED-E07",
+      "arm": "universal_preheat_mapping",
+      "method": "PROJECT_VARIANT",
+      "status": "PASS",
+      "expect": {
+        "detected": [
+          "conditions",
+          "exceptions",
+          "negation"
+        ],
+        "universal_rejected": true,
+        "two_clauses_still_cited": true
+      }
+    }
+  ]
+}

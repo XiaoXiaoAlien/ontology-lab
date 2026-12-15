@@ -1,0 +1,53 @@
+{
+  "source": {
+    "S1": "A 與 B 互斥。",
+    "S2": "同一嚴格時序下，流程 X 先於 Y。"
+  },
+  "gold": [
+    [
+      "A",
+      "disjointWith",
+      "B"
+    ],
+    [
+      "X",
+      "precedes",
+      "Y"
+    ]
+  ],
+  "symmetric_predicates": [
+    "disjointWith"
+  ],
+  "asymmetric_predicates": [
+    "precedes"
+  ],
+  "arms": [
+    {
+      "id": "DR02",
+      "arm": "both_predictions",
+      "pred": [
+        [
+          "B",
+          "disjointWith",
+          "A"
+        ],
+        [
+          "Y",
+          "precedes",
+          "X"
+        ]
+      ]
+    },
+    {
+      "id": "DR02",
+      "arm": "symmetric_only",
+      "pred": [
+        [
+          "B",
+          "disjointWith",
+          "A"
+        ]
+      ]
+    }
+  ]
+}

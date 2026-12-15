@@ -1,0 +1,1933 @@
+[
+  {
+    "arm": "identical",
+    "expected_status": "PASS",
+    "reason": null,
+    "observed": {
+      "matrices": {
+        "head": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "tail": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "weights": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "versions": {
+        "PAPER_SPEC": {
+          "literal": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 2
+            },
+            "status": "SCORED",
+            "intersection": [
+              [
+                "a",
+                "b"
+              ],
+              [
+                "b",
+                "c"
+              ]
+            ]
+          },
+          "fuzzy": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 2
+            },
+            "status": "SCORED",
+            "matched_pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "continuous": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 2
+            },
+            "status": "SCORED",
+            "score": 2,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": 1
+              },
+              {
+                "indices": [
+                  1,
+                  1
+                ],
+                "score": 1
+              }
+            ],
+            "consistent_one_to_one_node_mapping": true
+          }
+        },
+        "SNAPSHOT_BEHAVIOR": {
+          "literal": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 2
+            },
+            "status": "SCORED",
+            "intersection": [
+              [
+                "a",
+                "b"
+              ],
+              [
+                "b",
+                "c"
+              ]
+            ]
+          },
+          "fuzzy": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 2
+            },
+            "status": "SCORED",
+            "matched_pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "continuous": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 2
+            },
+            "status": "SCORED",
+            "score": 2,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": 1
+              },
+              {
+                "indices": [
+                  1,
+                  1
+                ],
+                "score": 1
+              }
+            ],
+            "consistent_one_to_one_node_mapping": true
+          },
+          "standalone_fuzzy": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 2
+            },
+            "status": "SCORED",
+            "matched_pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        "PROJECT_VARIANT": {
+          "literal": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 2
+            },
+            "status": "SCORED",
+            "intersection": [
+              [
+                "a",
+                "b"
+              ],
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        }
+      },
+      "assignment_oracle": {
+        "optimal_count": 1,
+        "score": 2
+      }
+    }
+  },
+  {
+    "arm": "empty_prediction",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "零節點保護回 0；precision 與 F1 的數學分母在此未定義。",
+    "observed": {
+      "matrices": {
+        "head": [],
+        "tail": [],
+        "weights": []
+      },
+      "versions": {
+        "PAPER_SPEC": {
+          "literal": {
+            "prf": [
+              null,
+              0,
+              null
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "NOT_APPLICABLE",
+            "intersection": []
+          },
+          "fuzzy": {
+            "prf": [
+              null,
+              0,
+              null
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "NOT_APPLICABLE",
+            "matched_pairs": []
+          },
+          "continuous": {
+            "prf": [
+              null,
+              0,
+              null
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "NOT_APPLICABLE",
+            "score": 0,
+            "assignment": [],
+            "consistent_one_to_one_node_mapping": true
+          }
+        },
+        "SNAPSHOT_BEHAVIOR": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "ZERO_GUARD",
+            "intersection": []
+          },
+          "fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "ZERO_GUARD",
+            "matched_pairs": []
+          },
+          "continuous": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "ZERO_GUARD",
+            "score": 0,
+            "assignment": [],
+            "consistent_one_to_one_node_mapping": true
+          },
+          "standalone_fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "ZERO_GUARD",
+            "matched_pairs": []
+          }
+        },
+        "PROJECT_VARIANT": {
+          "literal": {
+            "prf": [
+              null,
+              0,
+              null
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "NOT_APPLICABLE",
+            "intersection": []
+          }
+        }
+      },
+      "assignment_oracle": {
+        "optimal_count": 1,
+        "score": 0
+      }
+    }
+  },
+  {
+    "arm": "both_empty",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "雙空的快照零值來自保護，不能解讀為一般的量測零分或兩圖相等的滿分。",
+    "observed": {
+      "matrices": {
+        "head": [],
+        "tail": [],
+        "weights": []
+      },
+      "versions": {
+        "PAPER_SPEC": {
+          "literal": {
+            "prf": [
+              null,
+              null,
+              null
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 0
+            },
+            "status": "NOT_APPLICABLE",
+            "intersection": []
+          },
+          "fuzzy": {
+            "prf": [
+              null,
+              null,
+              null
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 0
+            },
+            "status": "NOT_APPLICABLE",
+            "matched_pairs": []
+          },
+          "continuous": {
+            "prf": [
+              null,
+              null,
+              null
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 0
+            },
+            "status": "NOT_APPLICABLE",
+            "score": 0,
+            "assignment": [],
+            "consistent_one_to_one_node_mapping": true
+          }
+        },
+        "SNAPSHOT_BEHAVIOR": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 0
+            },
+            "status": "ZERO_GUARD",
+            "intersection": []
+          },
+          "fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 0
+            },
+            "status": "ZERO_GUARD",
+            "matched_pairs": []
+          },
+          "continuous": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 0
+            },
+            "status": "ZERO_GUARD",
+            "score": 0,
+            "assignment": [],
+            "consistent_one_to_one_node_mapping": true
+          },
+          "standalone_fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 0
+            },
+            "status": "ZERO_GUARD",
+            "matched_pairs": []
+          }
+        },
+        "PROJECT_VARIANT": {
+          "literal": {
+            "prf": [
+              null,
+              null,
+              null
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 0
+            },
+            "status": "NOT_APPLICABLE",
+            "intersection": []
+          }
+        }
+      },
+      "assignment_oracle": {
+        "optimal_count": 1,
+        "score": 0
+      }
+    }
+  },
+  {
+    "arm": "isolated_prediction",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "Literal 的節點 guard 不處理有節點但無邊的圖。",
+    "observed": {
+      "matrices": {
+        "head": [],
+        "tail": [],
+        "weights": []
+      },
+      "versions": {
+        "PAPER_SPEC": {
+          "literal": {
+            "prf": [
+              null,
+              0,
+              null
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "NOT_APPLICABLE",
+            "intersection": []
+          },
+          "fuzzy": {
+            "prf": [
+              null,
+              0,
+              null
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "NOT_APPLICABLE",
+            "matched_pairs": []
+          },
+          "continuous": {
+            "prf": [
+              null,
+              0,
+              null
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "NOT_APPLICABLE",
+            "score": 0,
+            "assignment": [],
+            "consistent_one_to_one_node_mapping": true
+          }
+        },
+        "SNAPSHOT_BEHAVIOR": {
+          "literal": {
+            "prf": [
+              null,
+              null,
+              null
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "ERROR",
+            "intersection": [],
+            "error": "ZeroDivisionError"
+          },
+          "fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "ZERO_GUARD",
+            "matched_pairs": []
+          },
+          "continuous": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "ZERO_GUARD",
+            "score": 0,
+            "assignment": [],
+            "consistent_one_to_one_node_mapping": true
+          },
+          "standalone_fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "ZERO_GUARD",
+            "matched_pairs": []
+          }
+        },
+        "PROJECT_VARIANT": {
+          "literal": {
+            "prf": [
+              null,
+              0,
+              null
+            ],
+            "denominator": {
+              "pred": 0,
+              "ref": 2
+            },
+            "status": "NOT_APPLICABLE",
+            "intersection": []
+          }
+        }
+      },
+      "assignment_oracle": {
+        "optimal_count": 1,
+        "score": 0
+      }
+    }
+  },
+  {
+    "arm": "duplicate_concept",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "Literal 折疊標籤；Fuzzy 可讓兩條預測邊使用同一參考邊。Continuous 的滿額一對一限制才扣 Precision。",
+    "observed": {
+      "matrices": {
+        "head": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "tail": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "weights": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      "versions": {
+        "PAPER_SPEC": {
+          "literal": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          "fuzzy": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          "continuous": {
+            "prf": [
+              0.5,
+              1,
+              0.6666666666666666
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "score": 1,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": 1
+              }
+            ],
+            "consistent_one_to_one_node_mapping": true
+          }
+        },
+        "SNAPSHOT_BEHAVIOR": {
+          "literal": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          "fuzzy": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          "continuous": {
+            "prf": [
+              0.5,
+              1,
+              0.6666666666666666
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "score": 1,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": 1
+              }
+            ],
+            "consistent_one_to_one_node_mapping": true
+          },
+          "standalone_fuzzy": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          }
+        },
+        "PROJECT_VARIANT": {
+          "literal": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        }
+      },
+      "assignment_oracle": {
+        "optimal_count": 2,
+        "score": 1
+      }
+    }
+  },
+  {
+    "arm": "shared_head_alignment",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "同一預測 head 被兩個 edge 配對映至不同 ref ID，Continuous 仍滿分。",
+    "observed": {
+      "matrices": {
+        "head": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "tail": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "versions": {
+        "PAPER_SPEC": {
+          "literal": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          "fuzzy": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 2
+            },
+            "status": "SCORED",
+            "matched_pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "continuous": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 2
+            },
+            "status": "SCORED",
+            "score": 2,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": 1
+              },
+              {
+                "indices": [
+                  1,
+                  1
+                ],
+                "score": 1
+              }
+            ],
+            "consistent_one_to_one_node_mapping": false
+          }
+        },
+        "SNAPSHOT_BEHAVIOR": {
+          "literal": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          "fuzzy": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 2
+            },
+            "status": "SCORED",
+            "matched_pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "continuous": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 2
+            },
+            "status": "SCORED",
+            "score": 2,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": 1
+              },
+              {
+                "indices": [
+                  1,
+                  1
+                ],
+                "score": 1
+              }
+            ],
+            "consistent_one_to_one_node_mapping": false
+          },
+          "standalone_fuzzy": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 2,
+              "ref": 2
+            },
+            "status": "SCORED",
+            "matched_pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        "PROJECT_VARIANT": {
+          "literal": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        }
+      },
+      "assignment_oracle": {
+        "optimal_count": 2,
+        "score": 2
+      }
+    }
+  },
+  {
+    "arm": "near_wrong_parent",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "工程 oracle 標錯父。Fuzzy 入口給 1、Continuous 給 .8，裸函式 t=.9 的 Fuzzy 拒配。",
+    "observed": {
+      "matrices": {
+        "head": [
+          [
+            1
+          ]
+        ],
+        "tail": [
+          [
+            0.8
+          ]
+        ],
+        "weights": [
+          [
+            0.8
+          ]
+        ]
+      },
+      "versions": {
+        "PAPER_SPEC": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": []
+          },
+          "fuzzy": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": [
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          "continuous": {
+            "prf": [
+              0.8,
+              0.8,
+              0.8
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "score": 0.8,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": 0.8
+              }
+            ],
+            "consistent_one_to_one_node_mapping": true
+          }
+        },
+        "SNAPSHOT_BEHAVIOR": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": []
+          },
+          "fuzzy": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": [
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          "continuous": {
+            "prf": [
+              0.8,
+              0.8,
+              0.8
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "score": 0.8,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": 0.8
+              }
+            ],
+            "consistent_one_to_one_node_mapping": true
+          },
+          "standalone_fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": []
+          }
+        },
+        "PROJECT_VARIANT": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": []
+          }
+        }
+      },
+      "assignment_oracle": {
+        "optimal_count": 1,
+        "score": 0.8
+      }
+    }
+  },
+  {
+    "arm": "exact_threshold",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "同一常數 .436 在論文的嚴格不等式與快照含等號間跨過判界。",
+    "observed": {
+      "matrices": {
+        "head": [
+          [
+            1
+          ]
+        ],
+        "tail": [
+          [
+            0.436
+          ]
+        ],
+        "weights": [
+          [
+            0.436
+          ]
+        ]
+      },
+      "versions": {
+        "PAPER_SPEC": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": []
+          },
+          "fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": []
+          },
+          "continuous": {
+            "prf": [
+              0.436,
+              0.436,
+              0.436
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "score": 0.436,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": 0.436
+              }
+            ],
+            "consistent_one_to_one_node_mapping": true
+          }
+        },
+        "SNAPSHOT_BEHAVIOR": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": []
+          },
+          "fuzzy": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": [
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          "continuous": {
+            "prf": [
+              0.436,
+              0.436,
+              0.436
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "score": 0.436,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": 0.436
+              }
+            ],
+            "consistent_one_to_one_node_mapping": true
+          },
+          "standalone_fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": []
+          }
+        },
+        "PROJECT_VARIANT": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": []
+          }
+        }
+      },
+      "assignment_oracle": {
+        "optimal_count": 1,
+        "score": 0.436
+      }
+    }
+  },
+  {
+    "arm": "negative_similarity",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "矩形最大權重指派固定配對數，負值也進入總分；raw 分數可為負。",
+    "observed": {
+      "matrices": {
+        "head": [
+          [
+            1
+          ]
+        ],
+        "tail": [
+          [
+            -0.8
+          ]
+        ],
+        "weights": [
+          [
+            -0.8
+          ]
+        ]
+      },
+      "versions": {
+        "PAPER_SPEC": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": []
+          },
+          "fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": []
+          },
+          "continuous": {
+            "prf": [
+              -0.8,
+              -0.8,
+              -0.8
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "score": -0.8,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": -0.8
+              }
+            ],
+            "consistent_one_to_one_node_mapping": true
+          }
+        },
+        "SNAPSHOT_BEHAVIOR": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": []
+          },
+          "fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": []
+          },
+          "continuous": {
+            "prf": [
+              -0.8,
+              -0.8,
+              -0.8
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "score": -0.8,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": -0.8
+              }
+            ],
+            "consistent_one_to_one_node_mapping": true
+          },
+          "standalone_fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": []
+          }
+        },
+        "PROJECT_VARIANT": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": []
+          }
+        }
+      },
+      "assignment_oracle": {
+        "optimal_count": 1,
+        "score": -0.8
+      }
+    }
+  },
+  {
+    "arm": "orthogonal_reverse",
+    "expected_status": "PASS",
+    "reason": null,
+    "observed": {
+      "matrices": {
+        "head": [
+          [
+            0
+          ]
+        ],
+        "tail": [
+          [
+            0
+          ]
+        ],
+        "weights": [
+          [
+            0
+          ]
+        ]
+      },
+      "versions": {
+        "PAPER_SPEC": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": []
+          },
+          "fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": []
+          },
+          "continuous": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "score": 0,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": 0
+              }
+            ],
+            "consistent_one_to_one_node_mapping": true
+          }
+        },
+        "SNAPSHOT_BEHAVIOR": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": []
+          },
+          "fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": []
+          },
+          "continuous": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "score": 0,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": 0
+              }
+            ],
+            "consistent_one_to_one_node_mapping": true
+          },
+          "standalone_fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": []
+          }
+        },
+        "PROJECT_VARIANT": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": []
+          }
+        }
+      },
+      "assignment_oracle": {
+        "optimal_count": 1,
+        "score": 0
+      }
+    }
+  },
+  {
+    "arm": "similar_reverse",
+    "expected_status": "EXPECTED_LIMITATION",
+    "reason": "方向明確錯時，兩端相近仍可讓 Fuzzy 滿分、Continuous .8。",
+    "observed": {
+      "matrices": {
+        "head": [
+          [
+            0.8
+          ]
+        ],
+        "tail": [
+          [
+            0.8
+          ]
+        ],
+        "weights": [
+          [
+            0.8
+          ]
+        ]
+      },
+      "versions": {
+        "PAPER_SPEC": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": []
+          },
+          "fuzzy": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": [
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          "continuous": {
+            "prf": [
+              0.8,
+              0.8,
+              0.8
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "score": 0.8,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": 0.8
+              }
+            ],
+            "consistent_one_to_one_node_mapping": true
+          }
+        },
+        "SNAPSHOT_BEHAVIOR": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": []
+          },
+          "fuzzy": {
+            "prf": [
+              1,
+              1,
+              1
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": [
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          "continuous": {
+            "prf": [
+              0.8,
+              0.8,
+              0.8
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "score": 0.8,
+            "assignment": [
+              {
+                "indices": [
+                  0,
+                  0
+                ],
+                "score": 0.8
+              }
+            ],
+            "consistent_one_to_one_node_mapping": true
+          },
+          "standalone_fuzzy": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "matched_pairs": []
+          }
+        },
+        "PROJECT_VARIANT": {
+          "literal": {
+            "prf": [
+              0,
+              0,
+              0
+            ],
+            "denominator": {
+              "pred": 1,
+              "ref": 1
+            },
+            "status": "SCORED",
+            "intersection": []
+          }
+        }
+      },
+      "assignment_oracle": {
+        "optimal_count": 1,
+        "score": 0.8
+      }
+    }
+  }
+]
