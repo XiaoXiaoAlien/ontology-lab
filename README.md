@@ -21,7 +21,7 @@ How can we construct knowledge automatically without losing, distorting, or inve
 | EXP002 | Aggregation, normalization, lifecycle, export and representation | 43 synthetic test arms included in this repository |
 | EXP003 | Natural-language versus structured local LLM extraction | Protocol included; reference data excluded; inference pending |
 
-These experiments are targeted controls, not proof of general ontology construction performance. The complete builder is not yet implemented. This release candidate includes EXP001 and EXP002 synthetic fixtures and code, and EXP003 protocols only.
+The [EXP001 evidence report](docs/results/EXP001.md) and the [EXP002 evidence report](docs/results/EXP002.md) document the historical synthetic controls arm by arm, including their limitations and run fingerprints. The complete builder is not yet implemented.
 
 ## References and provenance
 
@@ -44,6 +44,6 @@ Expected limitations are intentional controls, not evidence of general model per
 
 ## Reproducibility
 
-Local Windows (Python 3.9.0) execution returned exit code 0 for both runners. EXP001: 3 PASS, 18 EXPECTED_LIMITATION; EXP002: 21 PASS, 22 EXPECTED_LIMITATION, 0 FAIL and 0 BLOCKED. All 64 arms matched the expected outcomes reported by the runners. This is not an end-to-end ontology builder benchmark.
+A previous public release-candidate verification on Windows (CPython 3.9.0) recorded exit code 0 for both runners. EXP001 recorded 3 PASS and 18 EXPECTED_LIMITATION. EXP002 recorded 21 PASS and 22 EXPECTED_LIMITATION. Those aggregate counts agree with the earlier private-workspace runs documented in the evidence reports. See [Experimental evidence provenance](PROVENANCE.md#experimental-evidence-release-1) for the separation between the execution records.
 
 See [CITATION.cff](CITATION.cff) for citation metadata.

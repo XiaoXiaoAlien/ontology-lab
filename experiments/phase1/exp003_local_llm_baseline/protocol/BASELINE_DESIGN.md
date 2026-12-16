@@ -1,6 +1,6 @@
 # EXP003B · 本地 LLM 單輪基準設計
 
-**PROPOSAL_ONLY。** 目前未開始 B0、B1。EXP003B 優先載入候選為 Qwen/Qwen3-4B-Instruct-2507 BF16，需在個人環境先確認指定 revision 可離線載入、tokenizer／chat template、GPU 記憶體與資源量測。有效 context capacity、GPU 記憶體峰值及 structured output 仍 UNVERIFIED。模型選擇與設定在看 evaluation 輸出前凍結。 [Runtime 盤點](RUNTIME_INVENTORY.md)
+**PROPOSAL_ONLY。** 目前未開始 B0、B1。EXP003B 優先載入候選為 Qwen/Qwen3-4B-Instruct-2507 BF16，需在個人環境先確認指定 revision 可離線載入、tokenizer／chat template、GPU 記憶體與資源量測。有效 context capacity、GPU 記憶體峰值及 structured output 仍 UNVERIFIED。模型選擇與設定在看 evaluation 輸出前凍結。
 
 | 基準臂 | 唯一控制變因 |
 |---|---|

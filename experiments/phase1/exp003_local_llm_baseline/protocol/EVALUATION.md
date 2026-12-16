@@ -8,7 +8,7 @@
 - 相同主張的明確重複合併計一次，保留原始次數及所有引用。遇語意歧義保留待審。再用精確角色、方向和作用域比較；gold 的可用同義、逆謂詞、對稱規則及 AST 等價需在凍結前登錄。兩個輸出與同一 gold 明確等價時只可配對一次。審查需分開看語意配對、指向證據、主張證據支持與域有效性。
 - 語意配對記 `EQUIVALENT`、`PRED_ENTAILS_GOLD_ONLY`、`GOLD_ENTAILS_PRED_ONLY`、`PARTIAL_OVERLAP`、`OVERGENERALIZED`（原限制被移除，另記實際蘊涵方向）、`CONTRADICTED`、`INSUFFICIENT_EVIDENCE`、`UNRESOLVED`。例如普遍式命題可能邏輯上涵蓋限定規則，來源仍只支持限定範圍。引用只有部分所需前提時可標部分支持。過度泛化及單向可推出態不算等價命中。
 - 對全部獨立輸出另外就來源分為 `SUPPORTED`、`PARTIALLY_SUPPORTED`、`CONTRADICTED`、`INSUFFICIENT_EVIDENCE`（已逐束查完仍無充分依據）、`UNRESOLVED`（未定或待審）。未收錄於 gold 的主張先依同一證據裁決，若獲充分支持就計入 precision 並列 gold 外正例。保留後續覆核清單，凍結版 recall 維持原分母。
-- 評分方向優先使用 EXP001 的 exact ordered edge 思路，配對後按 EXP002 的精確欄位差分。引用驗證沿用 EXP001 的 `inspect_pointer` 口徑，外加文件版、轉錄 hash、聯合證據組及可用的頁座標。這些是可重用的確定性檢查；原文蘊涵、物理、數學等價及模糊語意先保留為待審。Fuzzy／Continuous F1、embedding 相似度不作知識符合的判準。 [EXP001 規格與結果](../../../../research_notes/experiments/EXP001_EVALUATOR_CALIBRATION_REPORT.md) · [EXP002 逐欄比較](../../../../research_notes/experiments/EXP002_REPRESENTATION_COMPARISON.md)
+- 評分方向優先使用 EXP001 的 exact ordered edge 思路，配對後按 EXP002 的精確欄位差分。引用驗證沿用 EXP001 的 `inspect_pointer` 口徑，外加文件版、轉錄 hash、聯合證據組及可用的頁座標。這些是可重用的確定性檢查；原文蘊涵、物理、數學等價及模糊語意先保留為待審。Fuzzy／Continuous F1、embedding 相似度不作知識符合的判準。 [EXP001 規格與結果](../../../../docs/results/EXP001.md) · [EXP002 逐欄比較](../../../../docs/results/EXP002.md#d--representation-and-negative-controls)
 
 ## 計分單位與分母
 
@@ -32,6 +32,6 @@
 
 ## 隔離與版本
 
-Development 使用 MIT 兩束，Evaluation 使用 Concordia 五束。文件家族、頁鍵及證據依賴分隔，沒有正規化後完全相同的跨集 span。工程領域差異與文件差異在這個小樣本中共同變動。公開教材可能已在模型訓練資料中，從本地快取無法判斷訓練污染。 [切分稽核](../splits/assignment.json)
+Development 使用 MIT 兩束，Evaluation 使用 Concordia 五束。文件家族、頁鍵及證據依賴分隔，沒有正規化後完全相同的跨集 span。工程領域差異與文件差異在這個小樣本中共同變動。公開教材可能已在模型訓練資料中，從本地快取無法判斷訓練污染。
 
 Prompt 迭代只用 Development。正式推論只讀證據與固定提示。評估 Gold、oracle 與預期答案只供離線評分，模型、Critic、Retriever 和停止策略均不可讀取。按讀取 allowlist 製作模型輸入，封存證據、提示、分割及評分版本與原輸出雜湊。輸出觀察後的任何 gold 勘誤另立版本，保留舊版、理由、審查紀錄及分開重計。回報「額外已支持主張」供未來版參考，不回填本次凍結分母。
